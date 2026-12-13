@@ -59,5 +59,12 @@ const photos = [
   en: "Among yellowed pages and old headlines, the past continues to tell its stories.",
   src: "yesterdays-headlines.jpg",
   collection: "echoes-of-time"
- }
+ },
+{
+  title: "A Taste of Yesterday",
+  it: "Tra insegne d'altri tempi e il profumo del caffè, sopravvive il fascino dei piccoli rituali quotidiani.",
+  en: "Among timeless signs and the scent of coffee, the charm of everyday rituals lives on.",
+  src: "a-taste-of-yesterday.jpg",
+  collection: "echoes-of-time"
+}
 ];

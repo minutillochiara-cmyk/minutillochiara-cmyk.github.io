@@ -3,81 +3,218 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unspoken Stories | Chiara Minutillo</title>
+<title>Unspoken Stories | Chiara Minutilillo</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#101010;color:#f1efe9;font:16px/1.7 system-ui,sans-serif}
-header,section,footer{max-width:1100px;margin:auto;padding:28px 22px}
-header{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:#101010;
+  color:#f1efe9;
+  font:16px/1.7 system-ui,sans-serif;
+}
+header,section,footer{
+  max-width:1100px;
+  margin:auto;
+  padding:28px 22px;
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
 a,button{color:#c6ad85}
 a{text-decoration:none}
-button{background:none;border:1px solid #66543d;padding:9px 15px;cursor:pointer}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.15}
-h2{font-size:38px}
+button{
+  background:none;
+  border:1px solid #66543d;
+  padding:9px 15px;
+  cursor:pointer;
+}
+nav{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  flex-wrap:wrap;
+}
+h1,h2,h3{
+  font-family:Georgia,serif;
+  font-weight:normal;
+  line-height:1.15;
+}
+h2{font-size:38px;margin:15px 0}
 h3{font-size:24px;margin:12px 0 0}
-.eyebrow{letter-spacing:.25em;color:#c6ad85;font-size:12px}
-.hero{text-align:center;padding-top:0;padding-bottom:12px}
-.hero img{display:block;width:100%;height:auto;object-fit:contain;background:#171717;margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:36px 22px}
-figure{margin:0}
-figure button{border:0;padding:0;width:100%;display:block}
-figure img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#171717;display:block}
+.eyebrow{
+  letter-spacing:.25em;
+  color:#c6ad85;
+  font-size:12px;
+}
+.hero{
+  text-align:center;
+  padding-top:0;
+  padding-bottom:12px;
+}
+.hero img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+.collections-menu{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:20px;
+}
+.collections-menu a{
+  border:1px solid #66543d;
+  padding:10px 20px;
+}
+.collection{
+  padding:35px 0;
+  border-bottom:1px solid #38332c;
+  scroll-margin-top:20px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(
+    auto-fit,minmax(min(100%,270px),1fr)
+  );
+  gap:36px 22px;
+  margin-top:25px;
+}
+figure{margin:0;max-width:480px}
+figure button{
+  border:0;
+  padding:0;
+  width:100%;
+  display:block;
+}
+figure img{
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:contain;
+  background:#171717;
+  display:block;
+}
 p{color:#bcb8b1}
-footer{border-top:1px solid #38332c;font-size:13px}
-dialog{background:#101010;color:white;border:1px solid #555;max-width:95vw;max-height:95vh;text-align:center}
-dialog img{max-width:85vw;max-height:75vh;object-fit:contain}
+footer{
+  border-top:1px solid #38332c;
+  font-size:13px;
+}
+dialog{
+  background:#101010;
+  color:white;
+  border:1px solid #555;
+  max-width:95vw;
+  max-height:95vh;
+  text-align:center;
+}
+dialog img{
+  max-width:85vw;
+  max-height:75vh;
+  object-fit:contain;
+}
 dialog::backdrop{background:#000e}
 </style>
 </head>
+
 <body>
 
 <header>
-<span class="eyebrow">CHIARA MINUTILLO</span>
-<nav>
-<a href="#portfolio">Portfolio</a>
-<a href="#about" data-it="Chi sono" data-en="About">Chi sono</a>
-<button id="lang">EN</button>
-</nav>
+  <span class="eyebrow">CHIARA MINUTILLO</span>
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about"
+       data-it="Chi sono"
+       data-en="About">Chi sono</a>
+    <button id="lang">EN</button>
+  </nav>
 </header>
 
 <section class="hero">
-<img id="hero" src="cover.jpg" alt="Unspoken Stories — Photography by Chiara Minutillo">
+  <img src="cover.jpg"
+       alt="Unspoken Stories — Photography by Chiara Minutilillo">
 </section>
 
 <section id="portfolio">
-<div class="eyebrow">01 / URBAN PHOTOGRAPHY</div>
-<h2>In Transit</h2>
-<p data-it="Storie di vita urbana, tra binari, riflessi e attese." data-en="Stories of urban life, through tracks, reflections and moments of waiting.">Storie di vita urbana, tra binari, riflessi e attese.</p>
-<div class="grid" id="gallery"></div>
+
+  <div class="eyebrow">UNSPOKEN STORIES</div>
+
+  <h2 data-it="Collezioni fotografiche"
+      data-en="Photography Collections">
+      Collezioni fotografiche
+  </h2>
+
+  <p data-it="Ogni strada ha una storia. Non tutte le storie hanno una voce."
+     data-en="Every street has a story. Not every story has a voice.">
+     Ogni strada ha una storia. Non tutte le storie hanno una voce.
+  </p>
+
+  <div class="collections-menu"
+       id="collections-menu"></div>
+
+  <div id="gallery"></div>
+
 </section>
 
 <section id="about">
-<div class="eyebrow">BEHIND THE LENS</div>
-<h2>Chiara Minutillo</h2>
-<p data-it="Fotografo ciò che spesso passa inosservato. Un riflesso, una strada, la luce che attraversa il finestrino di un treno. La fotografia è il mio modo di osservare il mondo. La scrittura, quello di interpretarlo." data-en="I photograph what often goes unnoticed. A reflection, a street, the light passing through a train window. Photography is my way of observing the world. Writing is my way of interpreting it.">Fotografo ciò che spesso passa inosservato. Un riflesso, una strada, la luce che attraversa il finestrino di un treno. La fotografia è il mio modo di osservare il mondo. La scrittura, quello di interpretarlo.</p>
+
+  <div class="eyebrow">BEHIND THE LENS</div>
+
+  <h2>Chiara Minutilillo</h2>
+
+  <p data-it="Fotografo ciò che spesso passa inosservato. Un riflesso, una strada, la luce che attraversa il finestrino di un treno. La fotografia è il mio modo di osservare il mondo. La scrittura, quello di interpretarlo."
+     data-en="I photograph what often goes unnoticed. A reflection, a street, the light passing through a train window. Photography is my way of observing the world. Writing is my way of interpreting it.">
+     Fotografo ciò che spesso passa inosservato. Un riflesso, una strada, la luce che attraversa il finestrino di un treno. La fotografia è il mio modo di osservare il mondo. La scrittura, quello di interpretarlo.
+  </p>
+
 </section>
 
 <footer>
-© 2026 Chiara Minutillo — Unspoken Stories. All rights reserved.
+  © 2026 Chiara Minutilillo — Unspoken Stories.
+  All rights reserved.
 </footer>
 
 <dialog id="view">
-<button id="close" aria-label="Close">✕</button>
-<div><img id="large" alt=""></div>
-<h3 id="caption"></h3>
+  <button id="close" aria-label="Close">✕</button>
+  <div><img id="large" alt=""></div>
+  <h3 id="caption"></h3>
 </dialog>
 
 <script>
+
 let lang = 'it';
 let photoData = [];
 
+const collections = [
+  {
+    id: "in-transit",
+    number: "01",
+    title: "In Transit",
+    it: "Storie di vita urbana, tra binari, riflessi e attese.",
+    en: "Stories of urban life, through tracks, reflections and moments of waiting."
+  },
+  {
+    id: "echoes-of-time",
+    number: "02",
+    title: "Echoes of Time",
+    it: "La città custodisce la propria memoria nelle insegne sbiadite, nelle vecchie botteghe e nei luoghi che il tempo non è riuscito a cancellare. Frammenti di ieri che continuano ad abitare il presente.",
+    en: "The city preserves its memory in faded signs, old shops and places that time has failed to erase. Fragments of yesterday that continue to inhabit the present."
+  }
+];
+
 const g = document.getElementById('gallery');
 const v = document.getElementById('view');
+const menu = document.getElementById('collections-menu');
 
 function render(){
+
   document.documentElement.lang = lang;
-  document.querySelectorAll('[data-it]').forEach(e => {
+
+  document.querySelectorAll('[data-it]').forEach(e=>{
     e.textContent = e.dataset[lang];
   });
 
@@ -85,36 +222,76 @@ function render(){
     lang === 'it' ? 'EN' : 'IT';
 
   g.replaceChildren();
+  menu.replaceChildren();
 
-  photoData.forEach(p => {
-    const f = document.createElement('figure');
-    const b = document.createElement('button');
-    const im = document.createElement('img');
-    const h = document.createElement('h3');
-    const d = document.createElement('p');
+  collections.forEach(c=>{
 
-    im.src = p.src;
-    im.alt = p.title;
-    im.loading = 'lazy';
+    const items = photoData.filter(p=>
+      (p.collection || 'in-transit') === c.id
+    );
 
-    b.append(im);
-    b.onclick = () => {
-      document.getElementById('large').src = p.src;
-      document.getElementById('large').alt = p.title;
-      document.getElementById('caption').textContent = p.title;
-      v.showModal();
-    };
+    const link = document.createElement('a');
+    link.href = '#' + c.id;
+    link.textContent = c.title;
+    menu.append(link);
 
-    h.textContent = p.title;
-    d.textContent = p[lang];
+    const section = document.createElement('div');
+    section.className = 'collection';
+    section.id = c.id;
 
-    f.append(b,h,d);
-    g.append(f);
+    const label = document.createElement('div');
+    label.className = 'eyebrow';
+    label.textContent =
+      c.number + ' / URBAN PHOTOGRAPHY';
+
+    const heading = document.createElement('h2');
+    heading.textContent = c.title;
+
+    const description = document.createElement('p');
+    description.textContent = c[lang];
+
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+
+    items.forEach(p=>{
+
+      const f = document.createElement('figure');
+      const b = document.createElement('button');
+      const im = document.createElement('img');
+      const h = document.createElement('h3');
+      const d = document.createElement('p');
+
+      im.src = p.src;
+      im.alt = p.title;
+      im.loading = 'lazy';
+
+      b.append(im);
+
+      b.onclick = ()=>{
+        document.getElementById('large').src = p.src;
+        document.getElementById('large').alt = p.title;
+        document.getElementById('caption').textContent = p.title;
+        v.showModal();
+      };
+
+      h.textContent = p.title;
+      d.textContent = p[lang];
+
+      f.append(b,h,d);
+      grid.append(f);
+
+    });
+
+    section.append(label,heading,description,grid);
+    g.append(section);
+
   });
 }
 
 async function loadPhotos(){
-  try {
+
+  try{
+
     const response = await fetch(
       'photos.js?v=' + Date.now(),
       {cache:'no-store'}
@@ -127,6 +304,7 @@ async function loadPhotos(){
     const source = await response.text();
 
     const script = document.createElement('script');
+
     script.textContent = source +
       '\nwindow.unspokenPhotoData = photos;';
 
@@ -138,25 +316,30 @@ async function loadPhotos(){
     }
 
     photoData = window.unspokenPhotoData;
+
     render();
 
-  } catch(error){
+  }catch(error){
+
     g.textContent =
-      'Impossibile caricare le fotografie. Ricarica la pagina. / Unable to load photos. Please reload.';
+      'Impossibile caricare le fotografie. / Unable to load photos.';
+
     console.error(error);
+
   }
 }
 
-document.getElementById('lang').onclick = () => {
+document.getElementById('lang').onclick = ()=>{
   lang = lang === 'it' ? 'en' : 'it';
   render();
 };
 
-document.getElementById('close').onclick = () => {
+document.getElementById('close').onclick = ()=>{
   v.close();
 };
 
 loadPhotos();
+
 </script>
 
 </body>

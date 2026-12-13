@@ -73,5 +73,12 @@ const photos = [
   en: "A keeper of printed stories, a little newsstand stands the test of time in a world rushing towards the digital age.",
   src: "the-paper-keeper.jpg",
   collection: "echoes-of-time"
+ },
+ {
+  title: "The Silent Voice",
+  it: "Una voce che ha attraversato il mondo, oggi affidata al silenzio del bronzo, ma ancora viva nella memoria.",
+  en: "A voice that once travelled the world, now entrusted to the silence of bronze, yet still alive in memory.",
+  src: "the-silent-voice.jpg",
+  collection: "echoes-of-time"
  }
 ];

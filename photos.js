@@ -46,5 +46,11 @@ const photos = [
     it: "Un piccolo viaggio senza destinazione, dove il tempo gira in tondo e l’immaginazione galoppa libera.",
     en: "A little journey without a destination, where time moves in circles and imagination gallops free.",
     src: "carousel-dreams.jpg"
+  },
+  {
+  title: "Stillness in Motion",
+  it: "Un istante di quiete nel cuore della frenesia urbana, mentre tutto intorno continua a muoversi.",
+  en: "A moment of stillness amid the urban rush, while everything around keeps moving.",
+  src: "stillness-in-motion.jpg"
   }
 ];

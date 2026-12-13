@@ -34,5 +34,11 @@ const photos = [
     "it": "Geometrie e luce lungo il percorso.",
     "en": "Geometry and light along the way.",
     "src": "in-transit.jpg"
+  },
+  {
+    "title": "The Quiet Traveller",
+    "it": "Uno sguardo silenzioso, sospeso tra pensieri e destinazioni.",
+    "en": "A quiet gaze, suspended between thoughts and destinations.",
+    "src": "the-quiet-traveller.jpg"
   }
 ];

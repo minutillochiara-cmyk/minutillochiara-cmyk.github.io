@@ -52,5 +52,12 @@ const photos = [
   it: "Un istante di quiete nel cuore della frenesia urbana, mentre tutto intorno continua a muoversi.",
   en: "A moment of stillness amid the urban rush, while everything around keeps moving.",
   src: "stillness-in-motion.jpg"
-  }
+  },
+ {
+  title: "Yesterday's Headlines",
+  it: "Tra pagine ingiallite e vecchi titoli, il passato continua a raccontare le sue storie.",
+  en: "Among yellowed pages and old headlines, the past continues to tell its stories.",
+  src: "yesterdays-headlines.jpg",
+  collection: "echoes-of-time"
+ }
 ];

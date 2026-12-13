@@ -34,18 +34,10 @@ const photos = [
     "it": "Geometrie e luce lungo il percorso.",
     "en": "Geometry and light along the way.",
     "src": "in-transit.jpg"
-  },
-  {
-    "title": "The Quiet Traveller",
-    "it": "Uno sguardo silenzioso, sospeso tra pensieri e destinazioni.",
-    "en": "A quiet gaze, suspended between thoughts and destinations.",
-    "src": "the-quiet-traveller.jpg"
-  },
+  ,
   {
     "title": "Carousel Dreams",
     "it": "Un piccolo viaggio senza destinazione, dove il tempo gira in tondo e l'immaginazione galoppa libera.",
     "en": "A little journey without a destination, where time moves in circles and imagination gallops free.",
     "src": "carousel-dreams.jpg"
-  },
-  ]
-  
+  }

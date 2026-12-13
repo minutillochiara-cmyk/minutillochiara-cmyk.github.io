@@ -60,11 +60,18 @@ const photos = [
   src: "yesterdays-headlines.jpg",
   collection: "echoes-of-time"
  },
-{
+ {
   title: "A Taste of Yesterday",
   it: "Tra insegne d'altri tempi e il profumo del caffè, sopravvive il fascino dei piccoli rituali quotidiani.",
   en: "Among timeless signs and the scent of coffee, the charm of everyday rituals lives on.",
   src: "a-taste-of-yesterday.jpg",
   collection: "echoes-of-time"
-}
+ },
+ {
+  title: "The Paper Keeper",
+  it: "Custode di storie stampate, una piccola edicola resiste al tempo in un mondo che corre verso il digitale.",
+  en: "A keeper of printed stories, a little newsstand stands the test of time in a world rushing towards the digital age.",
+  src: "the-paper-keeper.jpg",
+  collection: "echoes-of-time"
+ }
 ];

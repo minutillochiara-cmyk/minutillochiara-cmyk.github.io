@@ -37,3 +37,202 @@ window.siteConfig = {
     en: "A photograph is more than an image to look at. It can become part of a space, accompany a memory or inspire a new emotion."
   }
 };
+window.siteConfig.privacy = {
+it: `INFORMATIVA SULLA PRIVACY
+
+Ai sensi dell'articolo 13 del Regolamento UE 2016/679 (GDPR).
+
+Ultimo aggiornamento: 15 dicembre 2026.
+
+1. TITOLARE DEL TRATTAMENTO
+
+Chiara Minutillo, autrice e responsabile del progetto fotografico Unspoken Stories.
+Sito web: https://unspokenstories.it
+Contatto privacy: chiara@pec.unspokenstories.it
+
+2. DATI PERSONALI TRATTATI
+
+Durante la navigazione e l'utilizzo del sito possono essere trattati:
+- Indirizzo IP e informazioni tecniche di navigazione.
+- Nome e cognome.
+- Indirizzo e-mail.
+- Oggetto e contenuto dei messaggi.
+- Preferenza linguistica.
+
+3. FINALITÀ DEL TRATTAMENTO
+
+I dati vengono trattati per garantire il funzionamento e la sicurezza del sito, rispondere alle richieste, gestire collaborazioni e progetti fotografici, valutare richieste di utilizzo delle immagini, memorizzare la lingua preferita e adempiere agli obblighi di legge.
+
+Il titolare non utilizza i dati per profilazione pubblicitaria o invio di newsletter.
+
+4. BASE GIURIDICA
+
+Il trattamento si fonda sul legittimo interesse del titolare al funzionamento e alla sicurezza del sito e alla gestione delle comunicazioni, sull'esecuzione di misure precontrattuali richieste dall'interessato e sull'adempimento degli obblighi di legge, secondo la finalità applicabile.
+
+Il conferimento dei dati tramite il modulo di contatto è volontario. La mancata compilazione dei campi obbligatori impedisce l'invio del messaggio.
+
+5. DESTINATARI DEI DATI
+
+Il sito utilizza i seguenti fornitori:
+- GitHub Pages: hosting del sito.
+- Register.it: gestione del dominio e della posta elettronica certificata.
+- Formspree: elaborazione e trasmissione dei messaggi del modulo di contatto.
+- Google Gmail: ricezione, conservazione e gestione delle comunicazioni.
+
+I dati possono inoltre essere comunicati alle autorità competenti nei casi previsti dalla legge.
+
+Informative dei fornitori:
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+https://formspree.io/legal/privacy-policy/
+https://www.register.it
+https://policies.google.com/privacy
+
+6. COOKIE E LOCAL STORAGE
+
+Il sito non integra direttamente strumenti pubblicitari, cookie di profilazione o servizi di analisi statistica dei visitatori.
+
+La tecnologia Local Storage viene utilizzata esclusivamente per memorizzare la lingua selezionata dal visitatore.
+
+La preferenza può essere eliminata tramite le impostazioni del browser.
+
+7. CONSERVAZIONE DEI DATI
+
+Le richieste di contatto vengono conservate per il tempo necessario alla loro gestione e, ordinariamente, per non oltre 12 mesi dalla conclusione delle comunicazioni.
+
+Periodi superiori possono essere necessari per rapporti contrattuali, obblighi di legge o tutela dei diritti del titolare.
+
+I dati tecnici e le copie gestite dai fornitori sono soggetti anche alle rispettive condizioni di conservazione.
+
+8. TRASFERIMENTI INTERNAZIONALI
+
+Alcuni fornitori possono trattare dati negli Stati Uniti o in altri Paesi esterni allo Spazio economico europeo.
+
+I trasferimenti devono essere disciplinati dalle garanzie previste dal GDPR, comprese le decisioni di adeguatezza applicabili e le clausole contrattuali standard.
+
+Formspree dichiara di utilizzare clausole contrattuali standard quando opera come responsabile del trattamento.
+
+Informazioni sulle garanzie applicabili e copie delle clausole pertinenti possono essere richieste al titolare tramite il contatto privacy.
+
+9. DIRITTI DELL'INTERESSATO
+
+Nei casi previsti dagli articoli 15-22 del GDPR, l'interessato può richiedere:
+- Accesso ai dati personali.
+- Rettifica.
+- Cancellazione.
+- Limitazione del trattamento.
+- Portabilità dei dati, ove applicabile.
+- Opposizione al trattamento.
+
+Le richieste possono essere inviate a:
+chiara@pec.unspokenstories.it
+
+L'interessato può inoltre presentare un reclamo al Garante per la protezione dei dati personali:
+https://www.garanteprivacy.it
+
+10. DECISIONI AUTOMATIZZATE
+
+Il titolare non utilizza sistemi decisionali automatizzati o strumenti di profilazione dei visitatori.
+
+11. AGGIORNAMENTI
+
+La presente informativa potrà essere aggiornata in caso di modifiche normative, tecniche o funzionali del sito.`,
+
+en: `PRIVACY POLICY
+
+Pursuant to Article 13 of Regulation EU 2016/679 (GDPR).
+
+Last updated: 15 December 2026.
+
+1. DATA CONTROLLER
+
+Chiara Minutillo, author and owner of the Unspoken Stories photography project.
+Website: https://unspokenstories.it
+Privacy contact: chiara@pec.unspokenstories.it
+
+2. PERSONAL DATA PROCESSED
+
+When browsing or using the website, the following information may be processed:
+- IP address and technical browsing information.
+- Full name.
+- Email address.
+- Subject and content of messages.
+- Language preference.
+
+3. PURPOSES OF PROCESSING
+
+Personal data is processed to ensure website functionality and security, respond to enquiries, manage collaborations and photographic projects, assess image licensing requests, remember language preferences and comply with legal obligations.
+
+The controller does not use personal data for advertising profiling or newsletters.
+
+4. LEGAL BASIS
+
+Depending on the purpose, processing is based on the controller's legitimate interests in website functionality, security and communications, pre-contractual measures requested by the data subject, and compliance with legal obligations.
+
+Providing personal data through the contact form is voluntary. However, failure to complete mandatory fields prevents submission.
+
+5. DATA RECIPIENTS
+
+The website uses the following service providers:
+- GitHub Pages: website hosting.
+- Register.it: domain management and certified email.
+- Formspree: contact form processing and message delivery.
+- Google Gmail: receiving, storing and managing communications.
+
+Personal data may also be disclosed to competent authorities where required by law.
+
+Service providers' privacy information:
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+https://formspree.io/legal/privacy-policy/
+https://www.register.it
+https://policies.google.com/privacy
+
+6. COOKIES AND LOCAL STORAGE
+
+The website does not directly integrate advertising tools, profiling cookies or visitor analytics services.
+
+Local Storage is used exclusively to remember the visitor's selected language.
+
+This preference can be removed through browser settings.
+
+7. DATA RETENTION
+
+Contact enquiries are retained for as long as necessary to handle them and ordinarily for no longer than 12 months after communications have ended.
+
+Longer retention periods may be necessary for contractual relationships, legal obligations or the protection of the controller's rights.
+
+Technical data and copies held by service providers are also subject to their respective retention conditions.
+
+8. INTERNATIONAL DATA TRANSFERS
+
+Some service providers may process personal data in the United States or other countries outside the European Economic Area.
+
+Transfers must be governed by the safeguards provided under the GDPR, including applicable adequacy decisions and Standard Contractual Clauses.
+
+Formspree states that it relies on Standard Contractual Clauses when acting as a data processor.
+
+Information about applicable safeguards and copies of relevant clauses may be requested from the controller using the privacy contact address.
+
+9. DATA SUBJECT RIGHTS
+
+Where applicable under Articles 15-22 of the GDPR, individuals have the right to:
+- Access their personal data.
+- Rectification.
+- Erasure.
+- Restriction of processing.
+- Data portability.
+- Object to processing.
+
+Requests may be submitted to:
+chiara@pec.unspokenstories.it
+
+Individuals may also lodge a complaint with the Italian Data Protection Authority:
+https://www.garanteprivacy.it
+
+10. AUTOMATED DECISION-MAKING
+
+The controller does not use automated decision-making systems or visitor profiling tools.
+
+11. POLICY UPDATES
+
+This privacy policy may be updated to reflect legal, technical or functional changes to the website.`
+};

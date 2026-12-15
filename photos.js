@@ -87,5 +87,12 @@ const photos = [
   en: "Amid the sound of footsteps and the everyday rush, two musicians give the city a different voice.",
   src: "street-melodies.jpg",
   collection: "human-fragments"
+ },
+ {
+  title: "Between Light and Motion",
+  it: "Tra il cielo che si tinge d'oro e la strada che continua a scorrere, la quotidianità incontra per un istante la poesia.",
+  en: "Between a golden sky and a road that never stops moving, everyday life meets poetry for a fleeting moment.",
+  src: "between-light-and-motion.jpg",
+  collection: "in-transit"
  }
 ];

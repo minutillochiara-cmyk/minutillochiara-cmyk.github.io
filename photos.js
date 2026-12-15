@@ -80,5 +80,12 @@ const photos = [
   en: "A voice that once travelled the world, now entrusted to the silence of bronze, yet still alive in memory.",
   src: "the-silent-voice.jpg",
   collection: "echoes-of-time"
+ },
+ {
+  title: "Street Melodies",
+  it: "Tra il rumore dei passi e la frenesia quotidiana, due musicisti regalano alla città una voce diversa.",
+  en: "Amid the sound of footsteps and the everyday rush, two musicians give the city a different voice.",
+  src: "street-melodies.jpg",
+  collection: "human-fragments"
  }
 ];

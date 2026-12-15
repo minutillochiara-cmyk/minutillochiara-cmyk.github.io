@@ -1,376 +1,608 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unspoken Stories | Chiara Minutilillo</title>
-
+<title>Unspoken Stories | Chiara Minutillo Photography</title>
+<meta name="description" content="Unspoken Stories, il portfolio fotografico di Chiara Minutillo. Urban photography, memoria, viaggi e frammenti di umanità.">
+<meta name="theme-color" content="#101010">
+<link rel="canonical" href="https://unspokenstories.it/">
+<meta property="og:title" content="Unspoken Stories">
+<meta property="og:description" content="Every street has a story. Not every story has a voice.">
+<meta property="og:image" content="https://unspokenstories.it/cover.jpg">
+<meta property="og:url" content="https://unspokenstories.it/">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;
-  background:#101010;
-  color:#f1efe9;
-  font:16px/1.7 system-ui,sans-serif;
+margin:0;
+background:#101010;
+color:#f1efe9;
+font:16px/1.8 system-ui,sans-serif;
 }
 header,section,footer{
-  max-width:1100px;
-  margin:auto;
-  padding:28px 22px;
+max-width:1100px;
+margin:auto;
+padding:45px 22px;
 }
 header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  flex-wrap:wrap;
-}
-a,button{color:#c6ad85}
-a{text-decoration:none}
-button{
-  background:none;
-  border:1px solid #66543d;
-  padding:9px 15px;
-  cursor:pointer;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:18px;
+padding-top:22px;
+padding-bottom:22px;
 }
 nav{
-  display:flex;
-  align-items:center;
-  gap:18px;
-  flex-wrap:wrap;
+display:flex;
+gap:16px;
+align-items:center;
+flex-wrap:wrap;
+font-size:13px;
 }
+a{color:#c6ad85;text-decoration:none}
+a:hover{color:#fff}
+button,input,textarea,select{font:inherit}
+button{
+background:none;
+color:#c6ad85;
+border:1px solid #66543d;
+padding:10px 18px;
+cursor:pointer;
+}
+button:hover{border-color:#c6ad85}
+button:disabled{opacity:.5;cursor:default}
 h1,h2,h3{
-  font-family:Georgia,serif;
-  font-weight:normal;
-  line-height:1.15;
+font-family:Georgia,serif;
+font-weight:normal;
+line-height:1.2;
 }
-h2{font-size:38px;margin:15px 0}
-h3{font-size:24px;margin:12px 0 0}
+h2{font-size:38px;margin:12px 0 20px}
+h3{font-size:24px;margin:14px 0 8px}
+p{color:#bcb8b1}
 .eyebrow{
-  letter-spacing:.25em;
-  color:#c6ad85;
-  font-size:12px;
+letter-spacing:.23em;
+color:#c6ad85;
+font-size:12px;
 }
-.hero{
-  text-align:center;
-  padding-top:0;
-  padding-bottom:12px;
-}
-.hero img{
-  display:block;
-  width:100%;
-  height:auto;
-}
+.hero{padding-top:0;padding-bottom:15px}
+.hero img{width:100%;height:auto;display:block}
 .collections-menu{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:20px;
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin:25px 0;
 }
 .collections-menu a{
-  border:1px solid #66543d;
-  padding:10px 20px;
+border:1px solid #66543d;
+padding:10px 18px;
 }
 .collection{
-  padding:35px 0;
-  border-bottom:1px solid #38332c;
-  scroll-margin-top:20px;
+padding:35px 0;
+border-bottom:1px solid #38332c;
 }
 .grid{
-  display:grid;
-  grid-template-columns:repeat(
-    auto-fit,minmax(min(100%,270px),1fr)
-  );
-  gap:36px 22px;
-  margin-top:25px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));
+gap:35px 24px;
+margin-top:25px;
 }
 figure{margin:0;max-width:480px}
 figure button{
-  border:0;
-  padding:0;
-  width:100%;
-  display:block;
+border:0;
+padding:0;
+width:100%;
+display:block;
 }
 figure img{
-  width:100%;
-  aspect-ratio:3/4;
-  object-fit:contain;
-  background:#171717;
-  display:block;
+width:100%;
+aspect-ratio:3/4;
+object-fit:contain;
+background:#171717;
+display:block;
 }
-p{color:#bcb8b1}
+.editorial{
+max-width:780px;
+border-top:1px solid #38332c;
+}
+.prose{white-space:pre-line}
+.quote{
+font-family:Georgia,serif;
+font-size:23px;
+font-style:italic;
+color:#c6ad85;
+}
+.portrait{
+width:100%;
+max-width:340px;
+margin:20px 0;
+}
+form{max-width:650px;margin-top:30px}
+label{display:block;margin:16px 0 6px}
+input:not([type=checkbox]),textarea,select{
+width:100%;
+background:#191919;
+color:#f1efe9;
+border:1px solid #66543d;
+padding:12px;
+border-radius:0;
+}
+textarea{min-height:150px;resize:vertical}
+.submit{
+background:#c6ad85;
+color:#101010;
+margin-top:20px;
+}
+.check{
+display:flex;
+align-items:flex-start;
+gap:10px;
+font-size:13px;
+}
+.check input{margin-top:6px}
+.social{display:flex;gap:20px;flex-wrap:wrap}
 footer{
-  border-top:1px solid #38332c;
-  font-size:13px;
+border-top:1px solid #38332c;
+font-size:13px;
+text-align:center;
 }
+footer a{margin:0 8px}
+details{margin:20px 0}
+summary{cursor:pointer;color:#c6ad85}
 dialog{
-  background:#101010;
-  color:white;
-  border:1px solid #555;
-  max-width:95vw;
-  max-height:95vh;
-  text-align:center;
+background:#101010;
+color:#f1efe9;
+border:1px solid #66543d;
+max-width:95vw;
+max-height:95vh;
+text-align:center;
 }
 dialog img{
-  max-width:85vw;
-  max-height:75vh;
-  object-fit:contain;
+max-width:85vw;
+max-height:75vh;
+object-fit:contain;
 }
 dialog::backdrop{background:#000e}
+[hidden]{display:none!important}
+@media(max-width:600px){
+header,section,footer{padding:28px 18px}
+h2{font-size:30px}
+nav{gap:12px}
+.hero{padding-top:0}
+}
 </style>
 </head>
-
 <body>
 
-<header>
-  <span class="eyebrow">CHIARA MINUTILLO</span>
-  <nav>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#about"
-       data-it="Chi sono"
-       data-en="About">Chi sono</a>
-    <button id="lang">EN</button>
-  </nav>
+<header id="home">
+<span class="eyebrow">CHIARA MINUTILLO</span>
+<nav>
+<a href="#home">Home</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#vision">The Vision</a>
+<a href="#about">Behind the Lens</a>
+<a href="#journal">Visual Journal</a>
+<a href="#prints" id="printsLink" hidden>Fine Art Prints</a>
+<a href="#contact">Get in Touch</a>
+<button id="lang" type="button">EN</button>
+</nav>
 </header>
 
 <section class="hero">
-  <img src="cover.jpg"
-       alt="Unspoken Stories — Photography by Chiara Minutilillo">
+<img src="cover.jpg" alt="Unspoken Stories — Photography by Chiara Minutillo">
 </section>
 
 <section id="portfolio">
-
-  <div class="eyebrow">UNSPOKEN STORIES</div>
-
-  <h2 data-it="Collezioni fotografiche"
-      data-en="Photography Collections">
-      Collezioni fotografiche
-  </h2>
-
-  <p data-it="Ogni strada ha una storia. Non tutte le storie hanno una voce."
-     data-en="Every street has a story. Not every story has a voice.">
-     Ogni strada ha una storia. Non tutte le storie hanno una voce.
-  </p>
-
-  <div class="collections-menu"
-       id="collections-menu"></div>
-
-  <div id="gallery"></div>
-
+<div class="eyebrow">UNSPOKEN STORIES</div>
+<h2 data-it="Collezioni fotografiche" data-en="Photography Collections">Collezioni fotografiche</h2>
+<p data-it="Ogni strada ha una storia. Non tutte le storie hanno una voce." data-en="Every street has a story. Not every story has a voice."></p>
+<div id="collections-menu" class="collections-menu"></div>
+<div id="gallery"></div>
 </section>
 
-<section id="about">
+<section id="vision" class="editorial">
+<div class="eyebrow">THE VISION</div>
+<h2 data-it="Oltre lo sguardo" data-en="Beyond the gaze"></h2>
+<p class="quote">Every street has a story. Not every story has a voice.</p>
+<p id="visionText" class="prose"></p>
+</section>
 
-  <div class="eyebrow">BEHIND THE LENS</div>
+<section id="about" class="editorial">
+<div class="eyebrow">BEHIND THE LENS</div>
+<h2>Chiara Minutillo</h2>
+<img id="portrait" class="portrait" alt="Chiara Minutillo" hidden>
+<p id="aboutText" class="prose"></p>
+</section>
 
-  <h2>Chiara Minutilillo</h2>
+<section id="journal" class="editorial">
+<div class="eyebrow">VISUAL JOURNAL</div>
+<h2>Beyond the Frame</h2>
+<p id="journalIntro"></p>
+<div id="journalEntries"></div>
+</section>
 
-  <p data-it="Fotografo ciò che spesso passa inosservato. Un riflesso, una strada, la luce che attraversa il finestrino di un treno. La fotografia è il mio modo di osservare il mondo. La scrittura, quello di interpretarlo."
-     data-en="I photograph what often goes unnoticed. A reflection, a street, the light passing through a train window. Photography is my way of observing the world. Writing is my way of interpreting it.">
-     Fotografo ciò che spesso passa inosservato. Un riflesso, una strada, la luce che attraversa il finestrino di un treno. La fotografia è il mio modo di osservare il mondo. La scrittura, quello di interpretarlo.
-  </p>
+<section id="prints" class="editorial" hidden>
+<div class="eyebrow">FINE ART PRINTS</div>
+<h2>Bring a Story into Your Space</h2>
+<p id="printsIntro"></p>
+<div id="printEntries" class="grid"></div>
+</section>
 
+<section id="contact" class="editorial">
+<div class="eyebrow">GET IN TOUCH</div>
+<h2>Every Conversation Begins with a Story</h2>
+<p id="contactIntro"></p>
+<div id="social" class="social"></div>
+
+<p id="contactUnavailable" data-it="Il modulo di contatto sarà disponibile a breve." data-en="The contact form will be available soon."></p>
+
+<form id="contactForm" method="POST" hidden>
+<label for="name" data-it="Nome e cognome" data-en="Full name"></label>
+<input id="name" name="name" autocomplete="name" required maxlength="150">
+
+<label for="email" data-it="Indirizzo e-mail" data-en="Email address"></label>
+<input id="email" name="email" type="email" autocomplete="email" required>
+
+<label for="reason" data-it="Motivo del contatto" data-en="Subject"></label>
+<select id="reason" name="subject" required>
+<option value="General enquiry" data-it="Informazioni generali" data-en="General enquiry"></option>
+<option value="Collaboration" data-it="Collaborazione artistica" data-en="Artistic collaboration"></option>
+<option value="Photography project" data-it="Progetto fotografico" data-en="Photography project"></option>
+<option value="Image licensing" data-it="Utilizzo delle immagini" data-en="Image licensing"></option>
+<option value="Fine art prints" data-it="Stampe fotografiche" data-en="Fine art prints"></option>
+<option value="Other" data-it="Altro" data-en="Other"></option>
+</select>
+
+<label for="message" data-it="Messaggio" data-en="Message"></label>
+<textarea id="message" name="message" required maxlength="5000"></textarea>
+
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+
+<label class="check">
+<input type="checkbox" name="privacy_read" value="yes" required>
+<span data-it="Dichiaro di aver letto l'informativa sulla privacy." data-en="I have read the privacy policy."></span>
+</label>
+<a href="#privacy" data-it="Leggi l'informativa" data-en="Read the privacy policy"></a>
+<br>
+<button class="submit" id="send" type="submit" data-it="Invia messaggio" data-en="Send message"></button>
+<p id="formStatus" role="status" aria-live="polite"></p>
+</form>
+</section>
+
+<section id="privacy" class="editorial">
+<details id="privacyDetails">
+<summary>Privacy Policy</summary>
+<p id="privacyText" class="prose"></p>
+<p>
+<a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree Privacy Policy</a>
+</p>
+<p>
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>
+</p>
+</details>
+</section>
+
+<section id="copyright" class="editorial">
+<details id="copyrightDetails">
+<summary>Image Usage &amp; Copyright</summary>
+<p data-it="Le fotografie originali e i testi di Chiara Minutillo pubblicati su Unspoken Stories sono protetti dal diritto d'autore. Salvo le eccezioni previste dalla legge, la riproduzione, la distribuzione e l'utilizzo delle opere richiedono l'autorizzazione dell'autrice. Per richieste di utilizzo, contattare l'autrice." data-en="Original photographs and texts by Chiara Minutillo published on Unspoken Stories are protected by copyright. Except where permitted by law, reproduction, distribution and use require the author's permission. Please contact the author for licensing enquiries."></p>
+</details>
 </section>
 
 <footer>
-  © 2026 Chiara Minutilillo — Unspoken Stories.
-  All rights reserved.
+<p>© <span id="year"></span> Chiara Minutillo — Unspoken Stories.</p>
+<p>All rights reserved.</p>
+<a href="#privacy">Privacy Policy</a>
+<a href="#copyright">Copyright</a>
+<a href="#contact">Contact</a>
 </footer>
 
 <dialog id="view">
-  <button id="close" aria-label="Close">✕</button>
-  <div><img id="large" alt=""></div>
-  <h3 id="caption"></h3>
+<button id="close" type="button" aria-label="Close">✕</button>
+<div><img id="large" alt=""></div>
+<h3 id="caption"></h3>
 </dialog>
 
 <script>
+let lang="it";
+try{
+lang=localStorage.getItem("unspoken-language")==="en"?"en":"it";
+}catch(e){}
 
-let lang = 'it';
-let photoData = [];
+let photoData=[];
+const $=id=>document.getElementById(id);
 
-const collections = [
-  {
-const collections = [
-  {
-    id: "in-transit",
-    number: "01",
-    title: "In Transit",
-    it: "Storie di vita urbana, tra binari, riflessi e attese.",
-    en: "Stories of urban life, through tracks, reflections and moments of waiting."
-  },
-  {
-    id: "echoes-of-time",
-    number: "02",
-    title: "Echoes of Time",
-    it: "La città custodisce la propria memoria nelle insegne sbiadite, nelle vecchie botteghe e nei luoghi che il tempo non è riuscito a cancellare. Frammenti di ieri che continuano ad abitare il presente.",
-    en: "The city preserves its memory in faded signs, old shops and places that time has failed to erase. Fragments of yesterday that continue to inhabit the present."
-  },
-  {
-    id: "human-fragments",
-    number: "03",
-    title: "Human Fragments",
-    it: "Volti, gesti, incontri e istanti di vita quotidiana. Piccoli frammenti di umanità che raccontano l'anima della città.",
-    en: "Faces, gestures, encounters and moments of everyday life. Little fragments of humanity revealing the soul of the city."
-  },
-  {
-    id: "urban-geometry",
-    number: "04",
-    title: "Urban Geometry",
-    it: "Linee, forme, simmetrie e prospettive. La geometria nascosta nel paesaggio urbano.",
-    en: "Lines, shapes, symmetry and perspectives. The hidden geometry of the urban landscape."
-  },
-  {
-    id: "after-dark",
-    number: "05",
-    title: "After Dark",
-    it: "Quando il sole tramonta, la città rivela un altro volto, fatto di luci, ombre e riflessi.",
-    en: "When the sun sets, the city reveals another face, shaped by lights, shadows and reflections."
-  },
-  {
-    id: "the-unnoticed",
-    number: "06",
-    title: "The Unnoticed",
-    it: "Dettagli dimenticati, oggetti silenziosi e piccole storie nascoste sotto gli occhi di tutti.",
-    en: "Forgotten details, silent objects and little stories hidden in plain sight."
-  }
+const collections=[
+{
+id:"in-transit",number:"01",title:"In Transit",
+it:"Storie di vita urbana, tra binari, riflessi e attese.",
+en:"Stories of urban life, through tracks, reflections and moments of waiting."
+},
+{
+id:"echoes-of-time",number:"02",title:"Echoes of Time",
+it:"La città custodisce la propria memoria nelle insegne sbiadite, nelle vecchie botteghe e nei luoghi che il tempo non è riuscito a cancellare. Frammenti di ieri che continuano ad abitare il presente.",
+en:"The city preserves its memory in faded signs, old shops and places that time has failed to erase. Fragments of yesterday that continue to inhabit the present."
+},
+{
+id:"human-fragments",number:"03",title:"Human Fragments",
+it:"Volti, gesti, incontri e istanti di vita quotidiana. Piccoli frammenti di umanità che raccontano l'anima della città.",
+en:"Faces, gestures, encounters and moments of everyday life. Little fragments of humanity revealing the soul of the city."
+},
+{
+id:"urban-geometry",number:"04",title:"Urban Geometry",
+it:"Linee, forme, simmetrie e prospettive. La geometria nascosta nel paesaggio urbano.",
+en:"Lines, shapes, symmetry and perspectives. The hidden geometry of the urban landscape."
+},
+{
+id:"after-dark",number:"05",title:"After Dark",
+it:"Quando il sole tramonta, la città rivela un altro volto, fatto di luci, ombre e riflessi.",
+en:"When the sun sets, the city reveals another face, shaped by lights, shadows and reflections."
+},
+{
+id:"the-unnoticed",number:"06",title:"The Unnoticed",
+it:"Dettagli dimenticati, oggetti silenziosi e piccole storie nascoste sotto gli occhi di tutti.",
+en:"Forgotten details, silent objects and little stories hidden in plain sight."
+}
 ];
 
-const g = document.getElementById('gallery');
-const v = document.getElementById('view');
-const menu = document.getElementById('collections-menu');
+function element(tag,text,className){
+const el=document.createElement(tag);
+if(text)el.textContent=text;
+if(className)el.className=className;
+return el;
+}
+
+function translate(){
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-it]").forEach(el=>{
+el.textContent=el.dataset[lang];
+});
+$("lang").textContent=lang==="it"?"EN":"IT";
+}
+
+function photoCard(p){
+const f=element("figure");
+const b=element("button");
+b.type="button";
+const im=element("img");
+im.src=p.src;
+im.alt=p.title;
+im.loading="lazy";
+b.append(im);
+b.onclick=()=>{
+$("large").src=p.src;
+$("large").alt=p.title;
+$("caption").textContent=p.title;
+$("view").showModal();
+};
+f.append(b,element("h3",p.title),element("p",p[lang]));
+return f;
+}
+
+function renderGallery(){
+$("gallery").replaceChildren();
+$("collections-menu").replaceChildren();
+
+collections.forEach(c=>{
+const items=photoData.filter(p=>(p.collection||"in-transit")===c.id);
+if(!items.length)return;
+
+const link=element("a",c.title);
+link.href="#"+c.id;
+$("collections-menu").append(link);
+
+const section=element("div",null,"collection");
+section.id=c.id;
+const grid=element("div",null,"grid");
+
+items.forEach(p=>grid.append(photoCard(p)));
+
+section.append(
+element("div",c.number+" / URBAN PHOTOGRAPHY","eyebrow"),
+element("h2",c.title),
+element("p",c[lang]),
+grid
+);
+$("gallery").append(section);
+});
+}
+
+function renderSite(){
+const c=window.siteConfig||{};
+
+[
+["visionText","vision"],
+["aboutText","about"],
+["journalIntro","journalIntro"],
+["contactIntro","contactIntro"],
+["printsIntro","printsIntro"],
+["privacyText","privacy"]
+].forEach(([id,key])=>{
+$(id).textContent=c[key]?.[lang]||"";
+});
+
+if(c.portrait){
+$("portrait").src=c.portrait;
+$("portrait").hidden=false;
+}else{
+$("portrait").hidden=true;
+}
+
+$("social").replaceChildren();
+
+[
+["Instagram",c.instagram],
+["Facebook",c.facebook],
+["Email",c.email?"mailto:"+c.email:""]
+].forEach(([name,url])=>{
+if(!url)return;
+const a=element("a",name);
+a.href=url;
+if(!url.startsWith("mailto:")){
+a.target="_blank";
+a.rel="noopener noreferrer";
+}
+$("social").append(a);
+});
+
+const contactReady=Boolean(
+c.contactEnabled &&
+c.formEndpoint &&
+c.privacy?.it &&
+c.privacy?.en
+);
+
+$("contactForm").hidden=!contactReady;
+$("contactUnavailable").hidden=contactReady;
+
+if(contactReady){
+$("contactForm").action=c.formEndpoint;
+}
+
+$("privacy").hidden=!c.privacy;
+
+const printsReady=Boolean(c.printsEnabled);
+$("prints").hidden=!printsReady;
+$("printsLink").hidden=!printsReady;
+}
+
+function renderJournal(){
+const container=$("journalEntries");
+container.replaceChildren();
+
+const entries=window.journal||[];
+
+if(!entries.length){
+container.append(element("p",
+lang==="it"?"Nuove storie in arrivo.":"New stories coming soon."));
+return;
+}
+
+entries.forEach(p=>{
+const article=element("article",null,"collection");
+article.append(element("h3",p.title));
+if(p.date)article.append(element("p",p.date,"eyebrow"));
+if(p.src){
+const im=element("img");
+im.src=p.src;
+im.alt=p.title;
+im.loading="lazy";
+im.style.width="100%";
+article.append(im);
+}
+article.append(element("p",p[lang],"prose"));
+container.append(article);
+});
+}
+
+function renderPrints(){
+$("printEntries").replaceChildren();
+(window.prints||[]).forEach(p=>{
+$("printEntries").append(photoCard(p));
+});
+}
 
 function render(){
-
-  document.documentElement.lang = lang;
-
-  document.querySelectorAll('[data-it]').forEach(e=>{
-    e.textContent = e.dataset[lang];
-  });
-
-  document.getElementById('lang').textContent =
-    lang === 'it' ? 'EN' : 'IT';
-
-  g.replaceChildren();
-  menu.replaceChildren();
-
-  collections.forEach(c=>{
-
-    const items = photoData.filter(p=>
-      (p.collection || 'in-transit') === c.id
-    );
-
-    const link = document.createElement('a');
-    link.href = '#' + c.id;
-    link.textContent = c.title;
-    menu.append(link);
-
-    const section = document.createElement('div');
-    section.className = 'collection';
-    section.id = c.id;
-
-    const label = document.createElement('div');
-    label.className = 'eyebrow';
-    label.textContent =
-      c.number + ' / URBAN PHOTOGRAPHY';
-
-    const heading = document.createElement('h2');
-    heading.textContent = c.title;
-
-    const description = document.createElement('p');
-    description.textContent = c[lang];
-
-    const grid = document.createElement('div');
-    grid.className = 'grid';
-
-    items.forEach(p=>{
-
-      const f = document.createElement('figure');
-      const b = document.createElement('button');
-      const im = document.createElement('img');
-      const h = document.createElement('h3');
-      const d = document.createElement('p');
-
-      im.src = p.src;
-      im.alt = p.title;
-      im.loading = 'lazy';
-
-      b.append(im);
-
-      b.onclick = ()=>{
-        document.getElementById('large').src = p.src;
-        document.getElementById('large').alt = p.title;
-        document.getElementById('caption').textContent = p.title;
-        v.showModal();
-      };
-
-      h.textContent = p.title;
-      d.textContent = p[lang];
-
-      f.append(b,h,d);
-      grid.append(f);
-
-    });
-
-    section.append(label,heading,description,grid);
-    g.append(section);
-
-  });
+translate();
+renderGallery();
+renderSite();
+renderJournal();
+renderPrints();
 }
 
-async function loadPhotos(){
-
-  try{
-
-    const response = await fetch(
-      'photos.js?v=' + Date.now(),
-      {cache:'no-store'}
-    );
-
-    if(!response.ok){
-      throw new Error('Photo list unavailable');
-    }
-
-    const source = await response.text();
-
-    const script = document.createElement('script');
-
-    script.textContent = source +
-      '\nwindow.unspokenPhotoData = photos;';
-
-    document.head.appendChild(script);
-    script.remove();
-
-    if(!Array.isArray(window.unspokenPhotoData)){
-      throw new Error('Invalid photo list');
-    }
-
-    photoData = window.unspokenPhotoData;
-
-    render();
-
-  }catch(error){
-
-    g.textContent =
-      'Impossibile caricare le fotografie. / Unable to load photos.';
-
-    console.error(error);
-
-  }
+async function loadScript(file){
+return new Promise((resolve,reject)=>{
+const s=document.createElement("script");
+s.src=file+"?v="+Date.now();
+s.onload=resolve;
+s.onerror=reject;
+document.head.append(s);
+});
 }
 
-document.getElementById('lang').onclick = ()=>{
-  lang = lang === 'it' ? 'en' : 'it';
-  render();
+async function init(){
+await Promise.allSettled([
+loadScript("site.js"),
+loadScript("journal.js"),
+loadScript("prints.js")
+]);
+
+try{
+const response=await fetch("photos.js?v="+Date.now(),{cache:"no-store"});
+if(!response.ok)throw new Error("Photo list unavailable");
+const source=await response.text();
+const script=document.createElement("script");
+script.textContent=source+"\nwindow.unspokenPhotoData = photos;";
+document.head.append(script);
+script.remove();
+if(!Array.isArray(window.unspokenPhotoData)){
+throw new Error("Invalid photo list");
+}
+photoData=window.unspokenPhotoData;
+render();
+}catch(error){
+render();
+$("gallery").textContent="Impossibile caricare le fotografie. / Unable to load photos.";
+console.error(error);
+}
+}
+
+$("lang").onclick=()=>{
+lang=lang==="it"?"en":"it";
+try{
+localStorage.setItem("unspoken-language",lang);
+}catch(e){}
+render();
 };
 
-document.getElementById('close').onclick = ()=>{
-  v.close();
+$("close").onclick=()=>$("view").close();
+
+$("view").onclick=e=>{
+if(e.target===$("view"))$("view").close();
 };
 
-loadPhotos();
+document.querySelectorAll('a[href="#privacy"]').forEach(a=>{
+a.onclick=()=>$("privacyDetails").open=true;
+});
 
+document.querySelectorAll('a[href="#copyright"]').forEach(a=>{
+a.onclick=()=>$("copyrightDetails").open=true;
+});
+
+$("contactForm").addEventListener("submit",async e=>{
+e.preventDefault();
+const form=e.currentTarget;
+const send=$("send");
+const status=$("formStatus");
+send.disabled=true;
+status.textContent=lang==="it"?"Invio in corso...":"Sending...";
+
+try{
+const response=await fetch(form.action,{
+method:"POST",
+body:new FormData(form),
+headers:{"Accept":"application/json"}
+});
+
+if(!response.ok)throw new Error("Submission failed");
+
+form.reset();
+status.textContent=lang==="it"
+?"Grazie! Il tuo messaggio è stato inviato."
+:"Thank you! Your message has been sent.";
+}catch(error){
+status.textContent=lang==="it"
+?"Invio non riuscito. Riprova più tardi."
+:"Unable to send your message. Please try again later.";
+}finally{
+send.disabled=false;
+}
+});
+
+$("year").textContent=new Date().getFullYear();
+
+init();
 </script>
-
 </body>
 </html>

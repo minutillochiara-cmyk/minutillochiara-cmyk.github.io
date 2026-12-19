@@ -94,5 +94,12 @@ const photos = [
   en: "Between a golden sky and a road that never stops moving, everyday life meets poetry for a fleeting moment.",
   src: "between-light-and-motion.jpg",
   collection: "in-transit"
- }
+ },
+ {
+  title: "A Silent Dialogue",
+  it: "Tra chi osserva e chi è dipinto, tra presente e passato, prende forma un dialogo che non ha bisogno di parole.",
+  en: "Between the observer and the painted figures, between present and past, a dialogue unfolds without the need for words.",
+  src: "a-silent-dialogue.jpg",
+  collection: "human-fragments"
+  }
 ];

@@ -129,5 +129,12 @@ const photos = [
   en: "Some eyes know our vulnerabilities, hold our silences and love us without asking us to be different.",
   src: "the-eyes-that-know.jpg",
   collection: "beyond-words"
+ },
+ {
+  title: "A Ribbon of Hope",
+  it: "Un nastro rosa custodisce una storia di fragilità, coraggio e amore. Perché alcune battaglie si affrontano anche grazie a chi cammina silenziosamente al nostro fianco.",
+  en: "A pink ribbon holds a story of vulnerability, courage and love. Because some battles are faced with the help of those who silently walk beside us.",
+  src: "a-ribbon-of-hope.jpg",
+  collection: "beyond-words"
  }
 ];

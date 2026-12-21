@@ -7,7 +7,7 @@ window.siteConfig = {
   email: "",
   instagram: "",
   facebook: "",
-  portrait: "",
+  portrait: "chiara-minutillo.jpg",
   printsEnabled: false,
 
   about: {

@@ -176,5 +176,202 @@ And if one day I find myself wondering what it means to be loved unconditionally
 I will simply need to look at this photograph again.
 
 Chiara Minutillo — Unspoken Stories`
+  },
+  {
+  title: "Beyond the Pink Ribbon — Oltre il nastro rosa",
+  date: "21.12.2026",
+  src: "a-ribbon-of-hope.jpg",
+
+  it: `Un nastro rosa pesa pochi grammi. Eppure, per chi conosce la storia che rappresenta, può racchiudere il peso di un'intera vita.
+
+In questa fotografia c'è Kira, con un grande fiocco rosa intorno al collo.
+
+Lei non conosce il significato di quel colore. Non sa che rappresenta la lotta contro il tumore al seno, che racchiude storie di donne, diagnosi, interventi chirurgici, paure, speranze e vite improvvisamente costrette a cambiare direzione.
+
+Non sa che una di quelle storie è la mia.
+
+Prima che il tumore entrasse nella mia vita, il nastro rosa era un simbolo che conoscevo. Oggi è un simbolo di cui conosco anche il peso.
+
+Perché c'è una differenza enorme tra conoscere una malattia e ritrovarsi a viverla.
+
+Ci sono parole che, una volta pronunciate, dividono l'esistenza in un prima e un dopo. Carcinoma è una di quelle.
+
+Da quel momento il corpo, che fino ad allora era stato semplicemente il luogo in cui abitavo, è diventato anche il luogo da cui proveniva una minaccia.
+
+Un corpo da esaminare, da curare, da operare. Un corpo che, dopo una mastectomia bilaterale, ho dovuto imparare a riconoscere nuovamente come mio.
+
+Si parla molto delle cicatrici lasciate dal tumore. Quelle visibili, quelle che un intervento chirurgico disegna sulla pelle.
+
+Si parla forse meno di quelle invisibili.
+
+Del rapporto con lo specchio. Della percezione della propria femminilità. Della paura che può insinuarsi dietro un dolore insolito, un esame da affrontare, un risultato da attendere. Della fatica di convivere con terapie che continuano anche quando, agli occhi degli altri, la malattia sembra ormai appartenere al passato.
+
+Perché non tutto finisce quando si esce da una sala operatoria.
+
+A volte è proprio allora che comincia un altro percorso, meno visibile, più silenzioso, profondamente personale.
+
+Alle donne che affrontano un tumore viene spesso attribuita una parola: guerriere.
+
+Comprendo l'affetto e l'incoraggiamento che si nascondono dietro quella definizione. Ma credo che ogni donna abbia anche il diritto di non riconoscersi in essa.
+
+Non sempre ci si sente coraggiose.
+
+A volte si ha semplicemente paura. A volte si è stanche. A volte si vorrebbe poter smettere, almeno per qualche istante, di essere la persona forte che gli altri sperano di vedere.
+
+E credo che anche questo debba trovare spazio nella narrazione della malattia.
+
+Non voglio sentirmi obbligata a trasformare ogni ferita in una lezione, ogni sofferenza in un'opportunità, ogni lacrima in una dimostrazione di forza.
+
+Non devo essere straordinaria per meritare di stare bene.
+
+Non devo sorridere per dimostrare di essere grata.
+
+Non devo nascondere le mie fragilità per rendere la mia storia più rassicurante.
+
+Ed è qui che, guardando questa fotografia, il mio pensiero torna a Kira.
+
+Lei non conosce le parole carcinoma, mastectomia, terapia ormonale. Non conosce il significato clinico delle mie cicatrici. Non sa distinguere una giornata di controlli medici da una qualsiasi altra giornata.
+
+Ma non ha mai avuto bisogno di conoscere tutto questo per amarmi.
+
+Non ha mai misurato la mia femminilità attraverso il mio corpo. Non ha mai avuto bisogno che io fossi forte, sorridente o piena di speranza.
+
+Ai suoi occhi non sono diventata una persona diversa.
+
+Sono rimasta io.
+
+E forse, quando si attraversa un'esperienza che cambia profondamente il modo in cui si percepisce sé stessi, ritrovare qualcuno il cui sguardo non è cambiato ha un valore difficile da spiegare.
+
+Kira non ha curato la mia malattia. Non ha cancellato le mie paure. Non ha potuto risparmiarmi il dolore.
+
+Ma la sua presenza mi ha ricordato qualcosa che, a volte, rischiavo di dimenticare: che il mio valore non dipende dall'integrità del mio corpo, dalla mia capacità di reagire o dalla forza con cui riesco ad affrontare la vita.
+
+Ho scelto di lasciare questa fotografia in bianco e nero, conservando soltanto il colore originale del fiocco.
+
+Quel rosa interrompe il grigio dell'immagine, senza cancellarlo.
+
+E forse è proprio così che immagino la speranza.
+
+Non come qualcosa che elimina il dolore, ma come qualcosa che riesce a esistere accanto ad esso. Una piccola traccia di colore che non pretende di ridipingere tutto il resto.
+
+Dietro ogni nastro rosa c'è una persona. Una storia che non può essere riassunta in una diagnosi, in una cartella clinica o nella parola sopravvivenza.
+
+Una persona che continua ad avere sogni, paure, desideri, contraddizioni e bisogno di essere amata.
+
+Io non sono il mio tumore.
+
+Non sono le parti del mio corpo che ho perduto.
+
+Non sono nemmeno il coraggio che gli altri possono attribuirmi.
+
+Sono una donna che continua a cercare il proprio posto nel mondo, a fotografare ciò che la emoziona, a scrivere ciò che fatica a pronunciare, ad amare e a desiderare di essere amata.
+
+E in questa fotografia c'è qualcuno che, senza conoscere il significato di un nastro rosa, sembra averlo compreso meglio di tante parole.
+
+Perché, prima della malattia, durante la malattia e oltre la malattia, ciò di cui abbiamo bisogno è anche questo:
+
+essere guardati senza essere ridotti a ciò che ci è accaduto.
+
+Essere amati per ciò che siamo.
+
+Anche quando siamo noi, per prime, a fare fatica a riconoscerci.
+
+Chiara Minutillo — Unspoken Stories`,
+
+  en: `A pink ribbon weighs only a few grams. Yet for those who know the story it represents, it can carry the weight of an entire lifetime.
+
+In this photograph is Kira, wearing a large pink bow around her neck.
+
+She does not know the meaning of that colour. She does not know that it represents the fight against breast cancer, that it holds stories of women, diagnoses, surgeries, fears, hopes and lives suddenly forced to change direction.
+
+She does not know that one of those stories is mine.
+
+Before cancer entered my life, the pink ribbon was a symbol I recognised. Today, it is a symbol whose weight I also understand.
+
+Because there is an enormous difference between knowing about an illness and finding yourself living through it.
+
+There are words that, once spoken, divide existence into a before and an after. Carcinoma is one of them.
+
+From that moment, my body, which until then had simply been the place I inhabited, also became the source of a threat.
+
+A body to be examined, treated and operated on. A body that, after a bilateral mastectomy, I had to learn to recognise as my own again.
+
+Much is said about the scars left by cancer. The visible ones, those that surgery draws upon the skin.
+
+Perhaps less is said about the invisible ones.
+
+About our relationship with the mirror. Our perception of femininity. The fear that can creep in behind an unfamiliar pain, an examination to undergo, a result to wait for. The difficulty of living with treatments that continue even when, in the eyes of others, the illness seems to belong to the past.
+
+Because not everything ends when you leave an operating theatre.
+
+Sometimes that is precisely when another journey begins, less visible, quieter and deeply personal.
+
+Women facing cancer are often given a particular name: warriors.
+
+I understand the affection and encouragement behind that description. But I believe every woman also has the right not to identify with it.
+
+We do not always feel courageous.
+
+Sometimes we are simply afraid. Sometimes we are tired. Sometimes we wish we could stop, even for a moment, being the strong person others hope to see.
+
+And I believe this, too, deserves a place in the narrative of illness.
+
+I do not want to feel obliged to turn every wound into a lesson, every suffering into an opportunity, every tear into a demonstration of strength.
+
+I do not have to be extraordinary to deserve to be well.
+
+I do not have to smile to prove that I am grateful.
+
+I do not have to hide my vulnerabilities to make my story more reassuring.
+
+And this is where, looking at this photograph, my thoughts return to Kira.
+
+She does not know the words carcinoma, mastectomy or hormone therapy. She does not understand the clinical meaning of my scars. She cannot distinguish a day of medical appointments from any other day.
+
+But she has never needed to understand any of this to love me.
+
+She has never measured my femininity through my body. She has never needed me to be strong, smiling or full of hope.
+
+In her eyes, I have not become someone different.
+
+I am still me.
+
+And perhaps, when you go through an experience that profoundly changes the way you see yourself, finding someone whose gaze has not changed holds a value that is difficult to explain.
+
+Kira did not cure my illness. She did not erase my fears. She could not spare me the pain.
+
+But her presence reminded me of something I sometimes risked forgetting: that my worth does not depend on the physical wholeness of my body, my ability to cope or the strength with which I face life.
+
+I chose to present this photograph in black and white, preserving only the original colour of the bow.
+
+That pink interrupts the grey without erasing it.
+
+And perhaps that is how I imagine hope.
+
+Not as something that removes pain, but as something capable of existing alongside it. A little trace of colour that does not attempt to repaint everything else.
+
+Behind every pink ribbon is a person. A story that cannot be summarised in a diagnosis, a medical record or the word survival.
+
+A person who continues to have dreams, fears, desires, contradictions and a need to be loved.
+
+I am not my cancer.
+
+I am not the parts of my body I have lost.
+
+Nor am I the courage others may attribute to me.
+
+I am a woman who continues to search for her place in the world, to photograph what moves her, to write what she struggles to say, to love and to long to be loved.
+
+And in this photograph is someone who, without knowing the meaning of a pink ribbon, seems to have understood it better than so many words could express.
+
+Because before illness, during illness and beyond illness, this is also what we need:
+
+To be seen without being reduced to what has happened to us.
+
+To be loved for who we are.
+
+Even when we ourselves struggle to recognise who that is.
+
+Chiara Minutillo — Unspoken Stories`
   }
 ];

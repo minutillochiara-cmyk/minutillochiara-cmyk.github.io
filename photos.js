@@ -101,5 +101,12 @@ const photos = [
   en: "Between the observer and the painted figures, between present and past, a dialogue unfolds without the need for words.",
   src: "a-silent-dialogue.jpg",
   collection: "human-fragments"
-  }
+ },
+  {
+  title: "The Language of Love",
+  it: "Un piccolo gesto di tenerezza racconta ciò che nessuna parola potrebbe esprimere.",
+  en: "A little gesture of tenderness tells a story that no words could ever express.",
+  src: "the-language-of-love.jpg",
+  collection: "beyond-words"
+ }
 ];

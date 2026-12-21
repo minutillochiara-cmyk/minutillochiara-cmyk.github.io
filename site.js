@@ -42,7 +42,7 @@ it: `INFORMATIVA SULLA PRIVACY
 
 Ai sensi dell'articolo 13 del Regolamento UE 2016/679 (GDPR).
 
-Ultimo aggiornamento: 15 dicembre 2026.
+Ultimo aggiornamento: 22 dicembre 2026.
 
 1. TITOLARE DEL TRATTAMENTO
 
@@ -65,6 +65,8 @@ I dati vengono trattati per garantire il funzionamento e la sicurezza del sito, 
 
 Il titolare non utilizza i dati per profilazione pubblicitaria o invio di newsletter.
 
+Il sito utilizza inoltre strumenti di analisi statistica per comprendere il numero delle visite, le pagine consultate e le prestazioni del sito, al fine di migliorare i contenuti e l'esperienza di navigazione.
+
 4. BASE GIURIDICA
 
 Il trattamento si fonda sul legittimo interesse del titolare al funzionamento e alla sicurezza del sito e alla gestione delle comunicazioni, sull'esecuzione di misure precontrattuali richieste dall'interessato e sull'adempimento degli obblighi di legge, secondo la finalità applicabile.
@@ -78,6 +80,7 @@ Il sito utilizza i seguenti fornitori:
 - Register.it: gestione del dominio e della posta elettronica certificata.
 - Formspree: elaborazione e trasmissione dei messaggi del modulo di contatto.
 - Google Gmail: ricezione, conservazione e gestione delle comunicazioni.
+- Cloudflare Web Analytics: analisi statistica delle visite e delle prestazioni del sito.
 
 I dati possono inoltre essere comunicati alle autorità competenti nei casi previsti dalla legge.
 
@@ -86,10 +89,20 @@ https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-s
 https://formspree.io/legal/privacy-policy/
 https://www.register.it
 https://policies.google.com/privacy
+https://www.cloudflare.com/privacypolicy/
 
-6. COOKIE E LOCAL STORAGE
+6. COOKIE, LOCAL STORAGE E ANALISI STATISTICA
 
-Il sito non integra direttamente strumenti pubblicitari, cookie di profilazione o servizi di analisi statistica dei visitatori.
+Il sito non integra direttamente strumenti pubblicitari o cookie di profilazione.
+
+Il sito utilizza Cloudflare Web Analytics per raccogliere informazioni statistiche sulle visite, sulle pagine consultate, sulla provenienza geografica approssimativa del traffico e sulle prestazioni del sito.
+
+Cloudflare Web Analytics è progettato per funzionare senza cookie di tracciamento e senza utilizzare tecniche di fingerprinting per identificare individualmente i visitatori.
+
+La finalità del trattamento è comprendere l'utilizzo del sito e migliorarne i contenuti e le prestazioni, sulla base del legittimo interesse del titolare, ove applicabile.
+
+Ulteriori informazioni:
+https://www.cloudflare.com/privacypolicy/
 
 La tecnologia Local Storage viene utilizzata esclusivamente per memorizzare la lingua selezionata dal visitatore.
 
@@ -141,7 +154,7 @@ en: `PRIVACY POLICY
 
 Pursuant to Article 13 of Regulation EU 2016/679 (GDPR).
 
-Last updated: 15 December 2026.
+Last updated: 22 December 2026.
 
 1. DATA CONTROLLER
 
@@ -164,6 +177,8 @@ Personal data is processed to ensure website functionality and security, respond
 
 The controller does not use personal data for advertising profiling or newsletters.
 
+The website also uses statistical analytics tools to understand visitor numbers, page views and website performance, in order to improve content and the browsing experience.
+
 4. LEGAL BASIS
 
 Depending on the purpose, processing is based on the controller's legitimate interests in website functionality, security and communications, pre-contractual measures requested by the data subject, and compliance with legal obligations.
@@ -177,6 +192,7 @@ The website uses the following service providers:
 - Register.it: domain management and certified email.
 - Formspree: contact form processing and message delivery.
 - Google Gmail: receiving, storing and managing communications.
+- Cloudflare Web Analytics: statistical analysis of website visits and performance.
 
 Personal data may also be disclosed to competent authorities where required by law.
 
@@ -185,10 +201,20 @@ https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-s
 https://formspree.io/legal/privacy-policy/
 https://www.register.it
 https://policies.google.com/privacy
+https://www.cloudflare.com/privacypolicy/
 
-6. COOKIES AND LOCAL STORAGE
+6. COOKIES, LOCAL STORAGE AND WEB ANALYTICS
 
-The website does not directly integrate advertising tools, profiling cookies or visitor analytics services.
+The website does not directly integrate advertising tools or profiling cookies.
+
+The website uses Cloudflare Web Analytics to collect statistical information about visits, page views, approximate geographical origin of traffic and website performance.
+
+Cloudflare Web Analytics is designed to operate without tracking cookies or fingerprinting techniques used to identify individual visitors.
+
+The purpose of this processing is to understand website usage and improve its content and performance, based on the controller's legitimate interests, where applicable.
+
+Further information:
+https://www.cloudflare.com/privacypolicy/
 
 Local Storage is used exclusively to remember the visitor's selected language.
 

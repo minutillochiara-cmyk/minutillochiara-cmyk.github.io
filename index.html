@@ -404,7 +404,7 @@ const grid=element("div",null,"grid");
 items.forEach(p=>grid.append(photoCard(p)));
 
 section.append(
-element("div",c.number+" / URBAN PHOTOGRAPHY","eyebrow"),
+element("div",c.number+" / "+(c.category || "URBAN PHOTOGRAPHY"),"eyebrow"),
 element("h2",c.title),
 element("p",c[lang]),
 grid

@@ -115,5 +115,12 @@ const photos = [
   en: "A curious gaze, a close encounter and the spontaneity of a soul discovering the world without prejudice.",
   src: "a-curious-soul.jpg",
   collection: "beyond-words"
+ },
+ {
+  title: "A Gentle Soul",
+  it: "In uno sguardo delicato si nasconde la bellezza di un'anima che non ha bisogno di parole per farsi comprendere.",
+  en: "Within a gentle gaze lies the beauty of a soul that needs no words to be understood.",
+  src: "a-gentle-soul.jpg",
+  collection: "beyond-words"
  }
 ];

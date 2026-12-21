@@ -108,5 +108,12 @@ const photos = [
   en: "A little gesture of tenderness tells a story that no words could ever express.",
   src: "the-language-of-love.jpg",
   collection: "beyond-words"
+ },
+ {
+  title: "A Curious Soul",
+  it: "Uno sguardo curioso, un incontro ravvicinato e la spontaneità di chi osserva il mondo senza pregiudizi.",
+  en: "A curious gaze, a close encounter and the spontaneity of a soul discovering the world without prejudice.",
+  src: "a-curious-soul.jpg",
+  collection: "beyond-words"
  }
 ];

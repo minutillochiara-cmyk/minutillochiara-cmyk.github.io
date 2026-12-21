@@ -3,7 +3,7 @@ window.siteConfig = {
   name: "Unspoken Stories",
   domain: "https://unspokenstories.it",
   formEndpoint: "https://formspree.io/f/xgayyldw",
-  contactEnabled: false,
+  contactEnabled: true,
   email: "",
   instagram: "",
   facebook: "",

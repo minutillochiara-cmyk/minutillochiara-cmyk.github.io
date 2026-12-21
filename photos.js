@@ -122,5 +122,12 @@ const photos = [
   en: "Within a gentle gaze lies the beauty of a soul that needs no words to be understood.",
   src: "a-gentle-soul.jpg",
   collection: "beyond-words"
+ },
+ {
+  title: "The Eyes That Know",
+  it: "Ci sono occhi che conoscono le nostre fragilità, custodiscono i nostri silenzi e ci amano senza chiederci di essere diversi.",
+  en: "Some eyes know our vulnerabilities, hold our silences and love us without asking us to be different.",
+  src: "the-eyes-that-know.jpg",
+  collection: "beyond-words"
  }
 ];

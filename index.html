@@ -654,11 +654,124 @@ container.append(article);
 }
 
 function renderPrints(){
-$("printEntries").replaceChildren();
-(window.prints||[]).forEach(p=>{
-$("printEntries").append(photoCard(p));
-});
+
+  const c = window.siteConfig || {};
+  const f = c.fineArt || {};
+  const settings = window.printConfig || {};
+
+  const fields = [
+    ["fineArtSubtitle", "subtitle"],
+    ["printsIntro", "introduction"],
+    ["fineArtCollectionTitle", "collectionTitle"],
+    ["fineArtFormatsTitle", "formatsTitle"],
+    ["fineArtFormatsIntro", "formatsIntro"],
+    ["fineArtCraftsmanship", "craftsmanship"],
+    ["fineArtEditionsTitle", "editionsTitle"],
+    ["fineArtEditionsText", "editionsText"],
+    ["fineArtRequestTitle", "requestTitle"],
+    ["fineArtRequestText", "requestText"],
+    ["fineArtRequestButton", "requestButton"],
+    ["fineArtSignature", "signature"]
+  ];
+
+  fields.forEach(([id,key])=>{
+    $(id).textContent = f[key]?.[lang] || "";
+  });
+
+  $("fineArtRequestButton").hidden = !(
+    c.contactEnabled &&
+    f.ordersEnabled &&
+    settings.ordersEnabled
+  );
+
+  $("printEntries").replaceChildren();
+
+  (window.prints || []).forEach(p=>{
+
+    const card = element("figure",null,"print-card");
+    const frame = element("div",null,"print-frame");
+
+    const button = element("button");
+    button.type = "button";
+    button.setAttribute("aria-label",p.title);
+
+    const image = element("img");
+    image.src = p.src;
+    image.alt = p.title;
+    image.loading = "lazy";
+
+    button.append(image);
+    frame.append(button);
+
+    button.onclick = ()=>{
+      $("large").src = p.src;
+      $("large").alt = p.title;
+      $("caption").textContent = p.title;
+      $("view").showModal();
+    };
+
+    const status = element(
+      "p",
+      p.available && f.ordersEnabled &&
+      settings.ordersEnabled
+        ? (lang === "it" ? "Disponibile" : "Available")
+        : (f.comingSoon?.[lang] || "Coming soon"),
+      "print-status"
+    );
+
+    const link = element(
+      "a",
+      lang === "it"
+        ? "Esplora la fotografia"
+        : "Explore photograph",
+      "fineart-button"
+    );
+
+    link.href = "/photo/" + p.id + "/";
+
+    card.append(
+      frame,
+      element("div","FINE ART PHOTOGRAPHY","eyebrow"),
+      element("h3",p.title),
+      element("p",p[lang]),
+      status,
+      link
+    );
+
+    $("printEntries").append(card);
+
+  });
+
+  $("printFormats").replaceChildren();
+
+  (window.printFormats || []).forEach(p=>{
+
+    const card = element("div",null,"print-format");
+
+    const price = p.price == null
+      ? (f.pricePending?.[lang] || "")
+      : new Intl.NumberFormat(
+          lang === "it" ? "it-IT" : "en-GB",
+          {
+            style:"currency",
+            currency:settings.currency || "EUR"
+          }
+        ).format(p.price);
+
+    card.append(
+      element("div","FINE ART PRINTS","eyebrow"),
+      element("h3",p.name),
+      element("p",p.size,"print-size"),
+      element("p",p[lang]),
+      element("p",price,"print-status")
+    );
+
+    $("printFormats").append(card);
+
+  });
+
 }
+
 
 function render(){
 translate();

@@ -1,4 +1,3 @@
-
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
@@ -518,6 +517,470 @@ for (const j of journal) {
 
     body: `
 <section class="editorial">
+
+<div class="eyebrow">VISUAL JOURNAL</div>
+
+<h1>${escape(j.title)}</h1>
+
+<p class="eyebrow">${escape(j.date)}</p>
+
+${j.src ? artwork(j) : ""}
+
+<div class="article-body">
+${bilingual(j.it, j.en, "div")}
+</div>
+
+${p ? `
+<p>
+<a href="${photoUrl(p)}"
+data-it="Esplora la fotografia"
+data-en="Explore the photograph">
+Esplora la fotografia
+</a>
+</p>` : ""}
+
+</section>`
+  }));
+}
+
+// COLLECTION PAGES
+
+for (const c of collections) {
+
+  const items = photos.filter(
+    p => (p.collection || "in-transit") === c.id
+  );
+
+  writePage(collectionUrl(c), layout({
+    title: c.title,
+    description: c.it,
+    image: items[0]?.src || "cover.jpg",
+    route: collectionUrl(c),
+
+    body: `
+<section>
+
+<div class="eyebrow">
+${escape(c.number)} /
+${escape(c.category || "URBAN PHOTOGRAPHY")}
+</div>
+
+<h1>${escape(c.title)}</h1>
+
+${bilingual(c.it, c.en)}
+
+<div class="grid">
+${items.map(photoCard).join("")}
+</div>
+
+${items.length ? "" : bilingual(
+  "Nuove fotografie in arrivo.",
+  "New photographs coming soon."
+)}
+
+</section>`
+  }));
+}
+
+// FINE ART PRINTS
+
+function formatPrice(price, language) {
+
+  if (price == null) {
+    return fineArt.pricePending?.[language] ||
+      (language === "it"
+        ? "Prezzo da definire"
+        : "Price to be announced");
+  }
+
+  return new Intl.NumberFormat(
+    language === "it" ? "it-IT" : "en-GB",
+    {
+      style: "currency",
+      currency: printConfig.currency || "EUR"
+    }
+  ).format(price);
+}
+
+function formatCard(f) {
+
+  return `
+<div class="print-option">
+
+<div class="eyebrow">FINE ART PRINTS</div>
+
+<h3>${escape(f.name)}</h3>
+
+<p class="print-option-size">
+${escape(f.size)}
+</p>
+
+${bilingual(f.it, f.en)}
+
+${bilingual(
+  formatPrice(f.price, "it"),
+  formatPrice(f.price, "en")
+)}
+
+</div>`;
+}
+
+if (printsEnabled) {
+
+  for (const p of prints) {
+
+    const c = collections.find(
+      c => c.id === p.collection
+    );
+
+    const canOrder =
+      ordersEnabled && p.available === true;
+
+    const availableIt = canOrder
+      ? "Disponibile"
+      : "Disponibile prossimamente";
+
+    const availableEn = canOrder
+      ? "Available"
+      : "Coming soon";
+
+    writePage(printUrl(p), layout({
+
+      title: p.title + " — Fine Art Print",
+      description: p.it,
+      image: p.src,
+      route: printUrl(p),
+
+      body: `
+<section class="editorial print-detail">
+
+<div class="eyebrow">
+<a href="/#prints">FINE ART PRINTS</a>
+/ ${escape(c?.title || "The Print Collection")}
+</div>
+
+<h1>${escape(p.title)}</h1>
+
+<p class="fineart-subtitle">
+Photography by Chiara Minutillo
+</p>
+
+<div class="print-preview">
+<img src="/${escape(p.src)}"
+alt="${escape(p.title)}">
+</div>
+
+<div class="artwork-credit">
+© Chiara Minutillo — Unspoken Stories
+</div>
+
+${bilingual(p.it, p.en)}
+
+<div class="print-notice">
+${bilingual(availableIt, availableEn)}
+</div>
+
+<div class="fineart-block">
+
+${bilingual(
+  "Formati e materiali",
+  "Formats & Materials",
+  "h2"
+)}
+
+${bilingual(
+  "Formati indicativi, da confermare in base alle proporzioni dell'opera originale.",
+  "Indicative sizes, subject to the proportions of the original artwork."
+)}
+
+<div class="print-options">
+${printFormats.map(formatCard).join("")}
+</div>
+
+${bilingual(
+  fineArt.craftsmanship?.it || "",
+  fineArt.craftsmanship?.en || ""
+)}
+
+</div>
+
+<div class="fineart-block">
+
+${bilingual(
+  "Edizioni e autenticità",
+  "Editions & Authenticity",
+  "h2"
+)}
+
+${bilingual(
+  fineArt.editionsText?.it || "",
+  fineArt.editionsText?.en || ""
+)}
+
+</div>
+
+<div class="fineart-block">
+
+${bilingual(
+  "Disponibilità e richieste",
+  "Availability & Enquiries",
+  "h2"
+)}
+
+${canOrder ? `
+
+${bilingual(
+  "Contatta l'autrice per informazioni sull'acquisto.",
+  "Contact the artist for purchase enquiries."
+)}
+
+<a class="print-action"
+href="/?print=${encodeURIComponent(p.title)}#contact"
+data-it="Richiedi informazioni"
+data-en="Request Information">
+Richiedi informazioni
+</a>
+
+` : bilingual(
+  "Quest'opera non è ancora disponibile per l'acquisto.",
+  "This artwork is not yet available for purchase."
+)}
+
+</div>
+
+<p>
+<a href="${photoUrl(p)}"
+data-it="Esplora la fotografia nel portfolio"
+data-en="Explore the photograph in the portfolio">
+Esplora la fotografia nel portfolio
+</a>
+</p>
+
+<p>
+<a href="/#prints"
+data-it="Torna alla collezione Fine Art"
+data-en="Back to the Fine Art Collection">
+Torna alla collezione Fine Art
+</a>
+</p>
+
+<div class="print-signature">
+${bilingual(
+  fineArt.signature?.it ||
+  "Ogni fotografia custodisce una storia.",
+  fineArt.signature?.en ||
+  "Every photograph holds a story."
+)}
+</div>
+
+</section>`
+    }));
+  }
+}
+
+// CONNECT HOMEPAGE TO INDIVIDUAL PAGES
+
+const navigation = `
+<script>
+
+const generatedPrintsEnabled = ${printsEnabled};
+
+const generatedPrintLinks = ${
+  JSON.stringify(
+    printsEnabled
+      ? prints.map(p => ({
+          src: p.src,
+          url: printUrl(p)
+        }))
+      : []
+  ).replace(/</g, "\\u003c")
+};
+
+function connectIndividualPages() {
+
+  document.querySelectorAll("#gallery figure").forEach(f => {
+
+    const im = f.querySelector("img");
+
+    if (!im || f.querySelector(".individual-link")) return;
+
+    const filename =
+      im.getAttribute("src").split("/").pop();
+
+    const id = filename.replace(/\\.[^.]+$/, "");
+
+    const a = document.createElement("a");
+
+    a.className = "individual-link";
+    a.href = "/photo/" + id + "/";
+
+    a.textContent =
+      document.documentElement.lang === "en"
+        ? "Explore photograph"
+        : "Esplora fotografia";
+
+    f.append(a);
+  });
+
+  document.querySelectorAll(
+    "#journalEntries article"
+  ).forEach(a => {
+
+    const title = a.querySelector("h3");
+
+    if (!title || a.querySelector(".individual-link")) return;
+
+    const id = title.textContent.split(" — ")[0]
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+
+    const link = document.createElement("a");
+
+    link.className = "individual-link";
+    link.href = "/journal/" + id + "/";
+
+    link.textContent =
+      document.documentElement.lang === "en"
+        ? "Open article"
+        : "Apri articolo";
+
+    a.append(link);
+  });
+
+  document.querySelectorAll(
+    "#collections-menu a"
+  ).forEach(a => {
+
+    const href = a.getAttribute("href");
+
+    if (href && href.startsWith("#")) {
+      a.href = "/collection/" + href.slice(1) + "/";
+    }
+  });
+
+  if (generatedPrintsEnabled) {
+
+    document.querySelectorAll(
+      "#printEntries figure"
+    ).forEach(f => {
+
+      const im = f.querySelector("img");
+
+      if (!im || f.querySelector(".print-detail-link")) return;
+
+      const filename =
+        im.getAttribute("src").split("/").pop();
+
+      const item = generatedPrintLinks.find(
+        p => p.src === filename
+      );
+
+      if (!item) return;
+
+      const link = document.createElement("a");
+
+      link.className = "fineart-button print-detail-link";
+      link.href = item.url;
+
+      link.textContent =
+        document.documentElement.lang === "en"
+          ? "Discover the Fine Art Print"
+          : "Scopri la stampa Fine Art";
+
+      f.append(link);
+    });
+  }
+
+}
+
+const observer = new MutationObserver(
+  connectIndividualPages
+);
+
+[
+  "gallery",
+  "journalEntries",
+  "collections-menu",
+  "printEntries"
+].forEach(id => {
+
+  const el = document.getElementById(id);
+
+  if (el) observer.observe(el, {
+    childList:true,
+    subtree:true
+  });
+
+});
+
+connectIndividualPages();
+
+</script>`;
+
+home = home.replaceAll(
+  "CHIARA MINUTILLO",
+  "CHIARA MINUTILLO"
+);
+
+// Correct the surname if misspelled.
+
+home = home.replaceAll(
+  "CHIARA MINUTILLO",
+  "CHIARA MINUTILLO"
+);
+
+home = home.replace(
+  "</body>",
+  navigation + "\n</body>"
+);
+
+fs.writeFileSync(
+  path.join(out, "index.html"),
+  home
+);
+
+// SITEMAP
+
+fs.writeFileSync(
+  path.join(out, "sitemap.xml"),
+
+  '<?xml version="1.0" encoding="UTF-8"?>\n' +
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+
+  urls.map(url =>
+    `<url><loc>${escape(url)}</loc></url>`
+  ).join("\n") +
+
+  '</urlset>'
+);
+
+// ROBOTS
+
+fs.writeFileSync(
+  path.join(out, "robots.txt"),
+
+  "User-agent: *\nAllow: /\nSitemap: " +
+  domain + "/sitemap.xml\n"
+);
+
+fs.writeFileSync(
+  path.join(out, ".nojekyll"),
+  ""
+);
+
+console.log("Generated " + urls.length + " pages.");
+
+console.log(
+  "Fine Art Prints: " +
+  (printsEnabled ? "enabled" : "disabled")
+);
+
+console.log(
+  "Print orders: " +
+  (ordersEnabled ? "enabled" : "disabled")
+);
+">
 
 <div class="eyebrow">VISUAL JOURNAL</div>
 

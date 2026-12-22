@@ -262,3 +262,94 @@ The controller does not use automated decision-making systems or visitor profili
 
 This privacy policy may be updated to reflect legal, technical or functional changes to the website.`
 };
+
+window.siteConfig.fineArt = {
+
+  enabled: false,
+  ordersEnabled: false,
+
+  title: "Bring a Story into Your Space",
+
+  subtitle: {
+    it: "La fotografia come forma d'arte.",
+    en: "Photography as a form of art."
+  },
+
+  introduction: {
+    it: `Una fotografia non è soltanto un'immagine da osservare. Può diventare parte di uno spazio, accompagnare un ricordo o suscitare una nuova emozione.
+
+La collezione Fine Art Prints di Unspoken Stories nasce dal desiderio di portare queste storie oltre lo schermo, trasformandole in opere da custodire, vivere e condividere.
+
+Ogni fotografia è selezionata personalmente dall'autrice per il suo valore narrativo ed estetico.`,
+
+    en: `A photograph is more than an image to look at. It can become part of a space, accompany a memory or inspire a new emotion.
+
+The Unspoken Stories Fine Art Prints collection was born from the desire to bring these stories beyond the screen, transforming them into works of art to treasure, experience and share.
+
+Each photograph is personally selected by the artist for its narrative and aesthetic value.`
+  },
+
+  collectionTitle: {
+    it: "La collezione",
+    en: "The Print Collection"
+  },
+
+  formatsTitle: {
+    it: "Formati e materiali",
+    en: "Formats & Materials"
+  },
+
+  formatsIntro: {
+    it: "Tre linee di stampa pensate per valorizzare ogni fotografia e adattarsi a spazi differenti. I formati effettivi rispettano le proporzioni dell'opera originale.",
+    en: "Three print collections designed to enhance each photograph and complement different spaces. Actual dimensions respect the proportions of the original artwork."
+  },
+
+  craftsmanship: {
+    it: "L'obiettivo è preservare la profondità dei contrasti, la delicatezza delle sfumature e il carattere originale di ogni fotografia attraverso materiali di qualità.",
+    en: "Our aim is to preserve the depth of contrast, the subtlety of tones and the original character of each photograph through quality materials."
+  },
+
+  editionsTitle: {
+    it: "Edizioni e autenticità",
+    en: "Editions & Authenticity"
+  },
+
+  editionsText: {
+    it: "Per alcune opere potranno essere disponibili edizioni firmate o numerate. Le caratteristiche di ciascuna edizione saranno indicate nella relativa scheda.",
+    en: "Signed or numbered editions may be available for selected works. The characteristics of each edition will be specified on its individual page."
+  },
+
+  requestTitle: {
+    it: "Porta una storia nel tuo spazio",
+    en: "Bring a Story into Your Space"
+  },
+
+  requestText: {
+    it: "Per informazioni sui formati, sui materiali, sulla disponibilità delle opere o per richieste personalizzate, contatta direttamente l'autrice.",
+    en: "For information about sizes, materials, artwork availability or personalised requests, please contact the artist directly."
+  },
+
+  requestButton: {
+    it: "Richiedi informazioni",
+    en: "Request Information"
+  },
+
+  pricePending: {
+    it: "Prezzo da definire",
+    en: "Price to be announced"
+  },
+
+  comingSoon: {
+    it: "Disponibile prossimamente",
+    en: "Coming soon"
+  },
+
+  copyright: "© Chiara Minutillo — Unspoken Stories",
+
+  signature: {
+    it: "Ogni fotografia custodisce una storia. Scegli quella che desideri portare con te.",
+    en: "Every photograph holds a story. Choose the one you wish to carry with you."
+  }
+
+};
+

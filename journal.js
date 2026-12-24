@@ -802,7 +802,7 @@ There is no need to attribute a history to these objects that we do not know. Th
 
     {
       type: "image",
-      src: "the-steps-that-never-returned.jpeg",
+      src: "the-steps-that-never-returned.jpg",
       title: "The Steps That Never Returned",
       href: "/photo/the-steps-that-never-returned/",
       copyright: "© Chiara Minutillo",

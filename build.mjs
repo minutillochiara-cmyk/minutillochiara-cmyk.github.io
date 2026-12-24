@@ -352,9 +352,17 @@ for(const p of photos){
    c=>c.id===(p.collection||'in-transit')
  );
 
- const related=journal.filter(
-   j=>j.src===p.src
- );
+ 
+const related=journal.filter(
+  j=>j.src===p.src ||
+  (
+    Array.isArray(j.sections) &&
+    j.sections.some(
+      s=>s.type==="image" && s.src===p.src
+    )
+  )
+);
+
 
  const pr=enabled
    ?prints.find(x=>x.src===p.src)

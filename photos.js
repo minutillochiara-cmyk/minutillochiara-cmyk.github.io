@@ -206,5 +206,61 @@ const photos = [
   en: "When two people hold each other close, even an entire city can fade into the background.",
   src: "where-the-world-fades.jpg",
   collection: "human-fragments"
+ },
+ {
+  title: "The Geometry of Silence",
+  it: "Tra le pareti del corridoio di Auschwitz, linee e prospettive conducono lo sguardo verso un silenzio carico di memoria.",
+  en: "Between the walls of a corridor at Auschwitz, lines and perspectives lead the gaze towards a silence filled with memory.",
+  src: "the-geometry-of-silence.jpg",
+  collection: "urban-geometry"
+ },
+ {
+  title: "Between Glass and Green",
+  it: "Tra il rigore delle geometrie architettoniche e la spontaneità della natura nasce un dialogo silenzioso, fatto di linee, riflessi e colori.",
+  en: "Between the precision of architectural geometry and the spontaneity of nature, a silent dialogue unfolds through lines, reflections and colours.",
+  src: "between-glass-and-green.jpg",
+  collection: "urban-geometry"
+ },
+ {
+  title: "When the City Glows",
+  it: "Quando cala la notte, la città non smette di vivere. Migliaia di luci ne ridisegnano i contorni, rivelandone un'anima diversa.",
+  en: "When night falls, the city does not stop living. Thousands of lights redraw its contours, revealing a different soul.",
+  src: "when-the-city-glows.jpg",
+  collection: "after-dark"
+ },
+ {
+  title: "When History Meets the Night",
+  it: "Quando la notte avvolge la città, le pietre antiche continuano a raccontare storie. Il passato e il presente si incontrano sotto la stessa luce.",
+  en: "When night embraces the city, ancient stones continue to tell their stories. Past and present meet beneath the same light.",
+  src: "when-history-meets-the-night.jpg",
+  collection: "after-dark"
+ },
+ {
+  title: "The Quiet Hours",
+  it: "Nelle ore silenziose della notte, la città ritrova un ritmo più lento. Una figura solitaria attraversa uno spazio in cui architettura, luce e silenzio si incontrano.",
+  en: "In the quiet hours of the night, the city finds a slower rhythm. A solitary figure crosses a space where architecture, light and silence meet.",
+  src: "the-quiet-hours.jpg",
+  collection: "after-dark"
+ },
+ {
+  title: "Two Ages, One Night",
+  it: "Due epoche, due linguaggi architettonici, un'unica notte. La città custodisce il proprio passato mentre la vita continua ai piedi dei suoi monumenti.",
+  en: "Two eras, two architectural languages, one night. The city preserves its past while life continues at the foot of its monuments.",
+  src: "two-ages-one-night.jpg",
+  collection: "after-dark"
+ },
+ {
+  title: "The Steps That Never Returned",
+  it: "Tra le scarpe delle vittime di Auschwitz, una piccola scarpa rossa emerge dal silenzio. Ogni scarpa apparteneva a una persona, a una vita, a una storia che non dobbiamo dimenticare.",
+  en: "Among the shoes of the victims of Auschwitz, a small red shoe emerges from the silence. Every shoe belonged to a person, a life, a story we must never forget.",
+  src: "the-steps-that-never-returned.jpg",
+  collection: "echoes-of-time"
+ },
+ {
+  title: "The Weight of Silence",
+  it: "Una catena, un lucchetto, il ferro segnato dal tempo. Ad Auschwitz anche gli oggetti più semplici invitano a riflettere sul significato della libertà e sull'importanza della memoria.",
+  en: "A chain, a padlock, iron marked by time. At Auschwitz, even the simplest objects invite us to reflect on the meaning of freedom and the importance of remembrance.",
+  src: "the-weight-of-silence.jpg",
+  collection: "echoes-of-time"
  }
 ];

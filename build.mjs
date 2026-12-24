@@ -425,47 +425,227 @@ article(j),
 
 }
 
+
+// JOURNAL — EDITORIAL COMPONENTS
+
+function journalFigure(data){
+
+  if(!data.src)return '';
+
+  const picture=`
+    <img
+      src="/${esc(data.src)}"
+      alt="${esc(data.title||'Unspoken Stories')}"
+      loading="lazy"
+      decoding="async">
+  `;
+
+  return `
+<figure class="journal-figure">
+
+${data.href
+  ?`<a class="journal-photo-link"
+       href="${esc(data.href)}">
+       ${picture}
+     </a>`
+  :picture}
+
+<figcaption class="journal-caption">
+
+${data.title
+  ?`<p class="journal-photo-title">
+      ${esc(data.title)}
+    </p>`
+  :''}
+
+${data.it||data.en
+  ?`<div class="journal-caption-text">
+      ${bi(data.it||'',data.en||'')}
+    </div>`
+  :''}
+
+<p class="image-credit">
+${esc(data.copyright||'© Chiara Minutillo')}
+</p>
+
+</figcaption>
+
+</figure>`;
+
+}
+
+
+function journalSection(s){
+
+  switch(s.type){
+
+    case 'heading':
+
+      return `
+<div class="journal-heading">
+${bi(s.it,s.en,'h2')}
+</div>`;
+
+    case 'text':
+
+      return `
+<div class="journal-text">
+${bi(s.it,s.en,'div')}
+</div>`;
+
+    case 'image':
+
+      return journalFigure(s);
+
+    case 'signature':
+
+      return `
+<div class="journal-signature">
+${bi(s.it,s.en,'div')}
+</div>`;
+
+    default:
+
+      return '';
+
+  }
+
+}
+
+
 // JOURNAL PAGES
 
 for(const j of journal){
 
- const p=photos.find(
-   p=>p.src===j.src
- );
+  const p=photos.find(
+    p=>p.src===j.src
+  );
 
- write(
-   article(j),
-   page(
-     j.title,
-     j.it.split('\n\n')[0],
-     j.src,
-     article(j),
+  const structured=
+    Array.isArray(j.sections) &&
+    j.sections.length>0;
 
-     `<section class="editorial">
+  const meta=[
+    j.date,
+    j.category
+  ].filter(Boolean).join(' · ');
 
-<div class="eyebrow">VISUAL JOURNAL</div>
+  const cover=j.src
+    ?journalFigure({
+      src:j.src,
+      title:j.coverTitle||'',
+      copyright:j.coverCopyright||
+        '© Chiara Minutillo',
+      href:j.coverLink||
+        (p?photo(p):'')
+    })
+    :'';
 
-<h1>${esc(j.title)}</h1>
+  const content=structured
+    ?j.sections.map(journalSection).join('')
+    :`<div class="journal-text">
+        ${bi(j.it,j.en,'div')}
+      </div>`;
 
-<p>${esc(j.date)}</p>
+  const relatedPhotos=photos.filter(p=>
+    p.src===j.src ||
+    (
+      structured &&
+      j.sections.some(s=>
+        s.type==='image' &&
+        s.src===p.src
+      )
+    )
+  );
 
-${j.src?image(j):''}
+  write(
+    article(j),
+    page(
+      j.title,
+      (j.it||'').split('\n\n')[0],
+      j.src,
+      article(j),
 
-<div class="article-body">
-${bi(j.it,j.en,'div')}
+      `<section class="editorial">
+
+<div class="eyebrow">
+VISUAL JOURNAL
 </div>
 
-${p?link(
+<h1 class="journal-title">
+${esc(j.title)}
+</h1>
+
+<p class="journal-meta">
+${esc(meta)}
+</p>
+
+${cover}
+
+${content}
+
+${relatedPhotos.length?`
+
+<div class="fineart-block">
+
+${bi(
+'Le fotografie di questa storia',
+'The photographs behind this story',
+'h2'
+)}
+
+<div class="grid">
+
+${relatedPhotos.map(p=>`
+
+<figure class="journal-figure">
+
+<a href="${photo(p)}">
+
+<img
+  src="/${esc(p.src)}"
+  alt="${esc(p.title)}"
+  loading="lazy">
+
+</a>
+
+<p class="image-credit">
+© Chiara Minutillo
+</p>
+
+<h3>${esc(p.title)}</h3>
+
+${link(
 photo(p),
 'Esplora la fotografia',
 'Explore the photograph'
-):''}
+)}
+
+</figure>
+
+`).join('')}
+
+</div>
+
+</div>
+
+`:''}
+
+<div class="fineart-block">
+
+${link(
+'/#journal',
+'Torna al Visual Journal',
+'Back to the Visual Journal'
+)}
+
+</div>
 
 </section>`,
 
-     'article'
-   )
- );
+      'article'
+    )
+  );
 
 }
 

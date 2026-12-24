@@ -171,5 +171,12 @@ const photos = [
   en: "An empty shape suggests a presence. Sometimes even what is missing can tell a story.",
   src: "the-shape-of-absence.jpg",
   collection: "the-unnoticed"
+ },
+ {
+  title: "Hidden in Bloom",
+  it: "Tra petali rosa e rami fioriti, una piccola presenza si confonde con la primavera. La natura custodisce meraviglie silenziose, visibili soltanto a chi si concede il tempo di osservare.",
+  en: "Among pink petals and blossoming branches, a quiet presence blends into spring. Nature holds silent wonders, visible only to those who take the time to observe.",
+  src: "hidden-in-bloom.jpg",
+  collection: "beyond-words"
  }
 ];

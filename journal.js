@@ -696,10 +696,9 @@ window.journal.push({
   date: "24.12.2026",
   category: "History & Memory",
   collection: "echoes-of-time",
-  src: "the-steps-that-never-returned.jpg",
-  coverTitle: "The Steps That Never Returned",
-  coverCopyright: "© Chiara Minutillo",
-  coverLink: "/photo/the-steps-that-never-returned/",
+  src: "where-silence-bears-witness.jpg",
+coverTitle: "Auschwitz-Birkenau Memorial and Museum",
+coverCopyright: "© Chiara Minutillo",
 
   sections: [
     {

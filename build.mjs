@@ -908,7 +908,13 @@ const data=${data};
 
 function add(node,url,it,en){
 
-if(!url||node.querySelector('.individual-link'))return;
+
+if(
+  !url ||
+  node.querySelector(
+    '.individual-link, .journal-permalink'
+  )
+)return;
 
 const a=document.createElement('a');
 

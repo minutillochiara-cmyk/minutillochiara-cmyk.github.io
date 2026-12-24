@@ -690,3 +690,228 @@ window.journal.push({
 
 });
 
+window.journal.push({
+  title: "Where Silence Bears Witness — Dove il silenzio testimonia",
+  slug: "where-silence-bears-witness",
+  date: "24.12.2026",
+  category: "History & Memory",
+  collection: "echoes-of-time",
+  src: "the-steps-that-never-returned.jpeg",
+  coverTitle: "The Steps That Never Returned",
+  coverCopyright: "© Chiara Minutillo",
+  coverLink: "/photo/the-steps-that-never-returned/",
+
+  sections: [
+    {
+      type: "text",
+      it: `Ci sono luoghi in cui fotografare assume un significato diverso.
+
+Luoghi in cui la ricerca della bellezza lascia spazio alla necessità di ricordare. In cui anche il gesto di premere il pulsante di scatto richiede rispetto, consapevolezza e silenzio.
+
+Auschwitz è uno di questi luoghi.`,
+
+      en: `There are places where photography takes on a different meaning.
+
+Places where the search for beauty gives way to the need to remember. Where even the simple act of pressing the shutter requires respect, awareness and silence.
+
+Auschwitz is one of those places.`
+    },
+
+    {
+      type: "heading",
+      it: "La geometria dell'assenza",
+      en: "The Geometry of Absence"
+    },
+
+    {
+      type: "image",
+      src: "the-geometry-of-silence.jpeg",
+      title: "The Geometry of Silence",
+      href: "/photo/the-geometry-of-silence/",
+      copyright: "© Chiara Minutillo",
+      it: "Auschwitz, Polonia. Uno spazio vuoto che invita alla memoria.",
+      en: "Auschwitz, Poland. An empty space that invites remembrance."
+    },
+
+    {
+      type: "text",
+      it: `Due pareti di cemento, linee che convergono, un corridoio vuoto.
+
+Dal punto di vista fotografico, la prospettiva conduce inevitabilmente lo sguardo verso il fondo dell'immagine. Ma conoscere il luogo in cui questa fotografia è stata scattata cambia profondamente il modo di osservarla.
+
+Non è più soltanto una questione di geometrie, proporzioni o composizione.
+
+Lo spazio acquista un peso.
+
+Il vuoto diventa parte del racconto.`,
+
+      en: `Two concrete walls, converging lines, an empty corridor.
+
+From a photographic perspective, the composition inevitably draws the viewer's gaze towards the far end of the image. Yet knowing where this photograph was taken profoundly changes the way we look at it.
+
+It is no longer simply a matter of geometry, proportion or composition.
+
+The space acquires a weight of its own.
+
+Emptiness becomes part of the story.`
+    },
+
+    {
+      type: "heading",
+      it: "Il peso del silenzio",
+      en: "The Weight of Silence"
+    },
+
+    {
+      type: "image",
+      src: "the-weight-of-silence.jpg",
+      title: "The Weight of Silence",
+      href: "/photo/the-weight-of-silence/",
+      copyright: "© Chiara Minutillo",
+      it: "Auschwitz, Polonia. Una riflessione sulla fragilità della libertà.",
+      en: "Auschwitz, Poland. A reflection on the fragility of freedom."
+    },
+
+    {
+      type: "text",
+      it: `Una catena, un cancello di ferro, un lucchetto.
+
+Oggetti apparentemente ordinari che, in questo luogo, evocano qualcosa di profondamente diverso.
+
+La ruggine, le imperfezioni del metallo e il contrasto tra il ferro scuro e il colore del lucchetto attirano lo sguardo. Ma ciò che rimane, oltre l'immagine, è una riflessione sulla libertà.
+
+Una libertà che milioni di persone si sono viste negare durante la persecuzione nazista.
+
+Non è necessario attribuire a questi oggetti una storia che non conosciamo. È il luogo stesso a ricordarci quanto fragile possa diventare la libertà quando la dignità umana viene calpestata.`,
+
+      en: `A chain, an iron gate, a padlock.
+
+Seemingly ordinary objects that, in this place, evoke something profoundly different.
+
+The rust, the imperfections of the metal and the contrast between the dark iron and the colour of the padlock draw the eye. Yet what remains beyond the image is a reflection on freedom.
+
+A freedom denied to millions of people during Nazi persecution.
+
+There is no need to attribute a history to these objects that we do not know. The place itself reminds us how fragile freedom can become when human dignity is violated.`
+    },
+
+    {
+      type: "heading",
+      it: "Le scarpe di chi non è tornato",
+      en: "The Shoes of Those Who Never Returned"
+    },
+
+    {
+      type: "image",
+      src: "the-steps-that-never-returned.jpeg",
+      title: "The Steps That Never Returned",
+      href: "/photo/the-steps-that-never-returned/",
+      copyright: "© Chiara Minutillo",
+      it: "Le scarpe delle vittime, conservate ad Auschwitz.",
+      en: "The victims' shoes, preserved at Auschwitz."
+    },
+
+    {
+      type: "text",
+      it: `Tra tutte le immagini, quella delle scarpe è forse la più difficile da osservare.
+
+Centinaia di scarpe consumate, sovrapposte, deformate dal tempo. E, tra loro, una piccola scarpa rossa.
+
+Il colore emerge quasi timidamente dalla massa indistinta.
+
+Ogni scarpa apparteneva a qualcuno. A una persona con un nome, una famiglia, delle abitudini, dei desideri. A qualcuno che aveva camminato per strada, che aveva avuto una casa, che aveva immaginato un futuro.
+
+Di fronte a questi oggetti, i numeri della storia tornano ad assumere una dimensione umana.
+
+Non erano soltanto vittime.
+
+Erano persone.`,
+
+      en: `Of all these images, the photograph of the shoes is perhaps the most difficult to look at.
+
+Hundreds of worn shoes, piled upon one another, distorted by time. And among them, a small red shoe.
+
+Its colour emerges almost timidly from the indistinct mass.
+
+Every shoe belonged to someone. A person with a name, a family, habits and dreams. Someone who had walked along streets, had a home and imagined a future.
+
+In the presence of these objects, the numbers of history regain their human dimension.
+
+They were not merely victims.
+
+They were people.`
+    },
+
+    {
+      type: "heading",
+      it: "La responsabilità di ricordare",
+      en: "The Responsibility to Remember"
+    },
+
+    {
+      type: "text",
+      it: `La fotografia non può restituire ciò che è stato sottratto. Non può raccontare fino in fondo il dolore di chi ha vissuto la deportazione, la persecuzione e lo sterminio.
+
+Può però contribuire a custodire la memoria.
+
+Può invitare chi osserva a fermarsi, a conoscere, a interrogarsi. A comprendere dove possono condurre l'odio, la discriminazione, la disumanizzazione e l'indifferenza.
+
+Queste immagini non vogliono trasformare la sofferenza in qualcosa di esteticamente affascinante. Vogliono essere un piccolo gesto di rispetto verso la storia e verso coloro ai quali è stata tolta la possibilità di raccontare la propria.
+
+Unspoken Stories nasce dal desiderio di dare spazio alle storie che non hanno voce.
+
+Ad Auschwitz, queste parole assumono un significato ancora più profondo.
+
+Perché ci sono silenzi che non devono essere riempiti.
+
+Devono essere ascoltati.
+
+E, soprattutto, non devono essere dimenticati.`,
+
+      en: `Photography cannot restore what was taken away. It cannot fully convey the suffering of those who experienced deportation, persecution and extermination.
+
+But it can help preserve memory.
+
+It can invite the viewer to stop, to learn and to question. To understand where hatred, discrimination, dehumanisation and indifference can lead.
+
+These images do not seek to turn suffering into something aesthetically fascinating. They are intended as a small gesture of respect towards history and towards those who were denied the opportunity to tell their own stories.
+
+Unspoken Stories was born from the desire to give space to stories that have no voice.
+
+At Auschwitz, these words take on an even deeper meaning.
+
+Because there are silences that do not need to be filled.
+
+They need to be heard.
+
+And, above all, they must never be forgotten.`
+    },
+
+    {
+      type: "text",
+      it: "In memoria delle vittime della Shoah e di tutte le vittime della persecuzione nazista.",
+      en: "In memory of the victims of the Holocaust and all victims of Nazi persecution."
+    },
+
+    {
+      type: "signature",
+      it: "Chiara Minutillo — Unspoken Stories",
+      en: "Chiara Minutillo — Unspoken Stories"
+    }
+  ]
+});
+
+{
+  const entry = window.journal[window.journal.length - 1];
+
+  entry.it = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.it || "")
+    .join("\n\n");
+
+  entry.en = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.en || "")
+    .join("\n\n");
+}
+

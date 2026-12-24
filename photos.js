@@ -136,5 +136,40 @@ const photos = [
   en: "A pink ribbon holds a story of vulnerability, courage and love. Because some battles are faced with the help of those who silently walk beside us.",
   src: "a-ribbon-of-hope.jpg",
   collection: "beyond-words"
+ },
+ {
+  title: "Traces of Time",
+  it: "Un semplice cucchiaio, una superficie consumata. Le piccole imperfezioni custodiscono la memoria dei gesti quotidiani.",
+  en: "A simple spoon, a worn surface. Small imperfections preserve the memory of everyday gestures.",
+  src: "traces-of-time.jpg",
+  collection: "the-unnoticed"
+ },
+ {
+  title: "Quiet Rituals",
+  it: "Nella semplicità dei gesti quotidiani si nasconde una bellezza discreta, fatta di abitudini, familiarità e silenzio.",
+  en: "Within the simplicity of everyday gestures lies a quiet beauty, shaped by habits, familiarity and silence.",
+  src: "quiet-rituals.jpg",
+  collection: "the-unnoticed"
+ },
+ {
+  title: "Silent Geometry",
+  it: "Un oggetto comune si trasforma in un equilibrio di linee, simmetrie, luci e ombre.",
+  en: "An ordinary object becomes a balance of lines, symmetry, light and shadow.",
+  src: "silent-geometry.jpg",
+  collection: "the-unnoticed"
+ },
+ {
+  title: "The Quiet Glow",
+  it: "Una luce discreta attraversa il silenzio, rivelando la poesia nascosta nelle cose più semplici.",
+  en: "A gentle glow crosses the silence, revealing the poetry hidden within the simplest things.",
+  src: "the-quiet-glow.jpg",
+  collection: "the-unnoticed"
+ },
+ {
+  title: "The Shape of Absence",
+  it: "Una forma vuota suggerisce una presenza. A volte anche ciò che manca riesce a raccontare una storia.",
+  en: "An empty shape suggests a presence. Sometimes even what is missing can tell a story.",
+  src: "the-shape-of-absence.jpg",
+  collection: "the-unnoticed"
  }
 ];

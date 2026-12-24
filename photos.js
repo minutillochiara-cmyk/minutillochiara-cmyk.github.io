@@ -178,5 +178,33 @@ const photos = [
   en: "Among pink petals and blossoming branches, a quiet presence blends into spring. Nature holds silent wonders, visible only to those who take the time to observe.",
   src: "hidden-in-bloom.jpg",
   collection: "beyond-words"
+ },
+ {
+  title: "A Moment Between Worlds",
+  it: "Tra l'eleganza dell'architettura storica di Varsavia e la semplicità della vita quotidiana, tre persone condividono uno spazio, ciascuna immersa nel proprio mondo.",
+  en: "Between the elegance of Warsaw's historic architecture and the simplicity of everyday life, three people share a space, each immersed in their own world.",
+  src: "a-moment-between-worlds.jpg",
+  collection: "human-fragments"
+ },
+ {
+  title: "Beyond the Gaze",
+  it: "Uno sguardo diretto, un istante sospeso. Un ritratto che invita a osservare oltre le apparenze, senza bisogno di parole.",
+  en: "A direct gaze, a suspended moment. A portrait that invites us to look beyond appearances, without the need for words.",
+  src: "beyond-the-gaze.jpg",
+  collection: "human-fragments"
+ },
+ {
+  title: "The Art of Walking Together",
+  it: "Non importa dove conduca la strada, ma la mano che scegliamo di stringere lungo il cammino.",
+  en: "What matters is not where the road leads, but the hand we choose to hold along the way.",
+  src: "the-art-of-walking-together.jpg",
+  collection: "human-fragments"
+ },
+ {
+  title: "Where the World Fades",
+  it: "Quando due persone si stringono, anche una città intera può diventare soltanto uno sfondo.",
+  en: "When two people hold each other close, even an entire city can fade into the background.",
+  src: "where-the-world-fades.jpg",
+  collection: "human-fragments"
  }
 ];

@@ -373,5 +373,65 @@ To be loved for who we are.
 Even when we ourselves struggle to recognise who that is.
 
 Chiara Minutillo — Unspoken Stories`
+  },
+  {
+  title: "The Beauty of Ordinary Things — La bellezza delle piccole cose",
+  date: "24.12.2026",
+  src: "the-unnoticed.jpg",
+  it: `Siamo così abituati a cercare la bellezza lontano da noi che spesso dimentichiamo di osservare ciò che abbiamo davanti agli occhi.
+
+Un cucchiaio appoggiato su un tavolo, una ciotola di legno, una lampadina accesa, un ventilatore immobile, una semplice formina per biscotti.
+
+Oggetti comuni. Apparentemente insignificanti. Eppure, se osservati con attenzione, capaci di raccontare qualcosa.
+
+In Traces of Time, le imperfezioni del legno e i graffi del metallo diventano testimonianze del tempo che passa.
+
+In Quiet Rituals, una ciotola e un cucchiaio raccontano l'intimità delle piccole abitudini quotidiane.
+
+In Silent Geometry, un ventilatore perde la sua funzione abituale per diventare un incontro di linee, simmetrie e ombre.
+
+In The Quiet Glow, la luce trasforma un oggetto ordinario in qualcosa di delicatamente poetico.
+
+Infine, in The Shape of Absence, una semplice sagoma vuota suggerisce che anche ciò che manca può avere una forma, una presenza, un significato.
+
+Da queste cinque fotografie nasce The Unnoticed, una collezione dedicata a ciò che attraversa silenziosamente le nostre giornate senza attirare la nostra attenzione.
+
+Non volevo trasformare questi oggetti in qualcosa di straordinario. Volevo imparare a riconoscere ciò che di straordinario possedevano già.
+
+Perché fotografare non significa necessariamente andare alla ricerca di qualcosa di nuovo. A volte significa guardare con occhi nuovi qualcosa che conosciamo da sempre.
+
+Forse la bellezza non è così rara come pensiamo.
+
+Forse siamo semplicemente troppo distratti per accorgercene.
+
+Chiara Minutillo — Unspoken Stories`,
+
+  en: `We are so accustomed to searching for beauty far away that we often forget to notice what is right in front of us.
+
+A spoon resting on a table, a wooden bowl, a glowing light bulb, a motionless fan, a simple cookie cutter.
+
+Ordinary objects. Seemingly insignificant. Yet, when observed closely, each has something to tell.
+
+In Traces of Time, the imperfections of the wood and the scratches on the metal become witnesses to the passing of time.
+
+In Quiet Rituals, a bowl and a spoon speak of the intimacy of our small daily habits.
+
+In Silent Geometry, a fan leaves its usual function behind and becomes an encounter of lines, symmetry and shadows.
+
+In The Quiet Glow, light transforms an ordinary object into something quietly poetic.
+
+Finally, in The Shape of Absence, a simple empty outline suggests that even what is missing can have a shape, a presence and a meaning.
+
+From these five photographs comes The Unnoticed, a collection dedicated to the things that quietly accompany our days without drawing our attention.
+
+I did not want to turn these objects into something extraordinary. I wanted to learn to recognise what was already extraordinary about them.
+
+Because photography is not necessarily about searching for something new. Sometimes it is about looking with new eyes at something we have always known.
+
+Perhaps beauty is not as rare as we think.
+
+Perhaps we are simply too distracted to notice it.
+
+Chiara Minutillo — Unspoken Stories`
   }
 ];

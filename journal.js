@@ -433,5 +433,71 @@ Perhaps beauty is not as rare as we think.
 Perhaps we are simply too distracted to notice it.
 
 Chiara Minutillo — Unspoken Stories`
+  },
+  {
+  title: "The Things You Left Behind — Le cose che hai lasciato",
+  date: "24.12.2026",
+  src: "the-things-you-left-behind.jpg",
+
+  it: `Ci sono assenze che occupano più spazio di una presenza.
+
+Le tue copertine sono ancora qui. Il tuo maglioncino, le piccole cose che fino a ieri appartenevano alla nostra quotidianità e che oggi custodiscono un significato completamente diverso.
+
+Oggetti che non hanno cambiato forma. È cambiato il mondo intorno a loro.
+
+Mi ritrovo a guardare quelle cose e a pensare a quanto fosse naturale averti accanto. A tutte quelle passeggiate di cui non sapevo che un giorno avrei sentito così tanto la mancanza.
+
+«Hai reso ogni passeggiata un'avventura senza fretta: ora corro senza guinzaglio, ma il mio cuore resta con te.»
+
+Poche parole, racchiuse in una busta lilla. Parole che vorrei immaginare scritte da te.
+
+Mi hai insegnato che l'amore può esistere senza pretese, senza condizioni, senza bisogno di spiegazioni. Che si può essere amati anche nei giorni in cui si fa fatica ad amare sé stessi.
+
+Oggi non ho fotografato la bellezza di un oggetto. Ho fotografato il peso di un'assenza.
+
+Ho fotografato ciò che resta quando non possiamo più stringere qualcuno, ma continuiamo a portarlo dentro di noi.
+
+Questa non è una fotografia perfetta. Non vuole esserlo.
+
+È un frammento della mia vita. Un ricordo. Un modo per custodire qualcosa che nessuna fotografia potrà mai restituirmi completamente.
+
+Buon viaggio, piccola Kira.
+
+Grazie per avermi fatto conoscere un amore che non chiedeva nulla in cambio.
+
+Chiara Minutillo — Unspoken Stories
+
+In loving memory of Kira.`,
+
+  en: `Some absences take up more space than a presence.
+
+Your blankets are still here. Your little sweater, the small things that until yesterday were part of our everyday life and today hold an entirely different meaning.
+
+Objects that have not changed their shape. The world around them has changed.
+
+I find myself looking at these things and thinking about how natural it felt to have you beside me. About all those walks I never knew I would one day miss so deeply.
+
+"You made every walk an unhurried adventure: now I run without a leash, but my heart stays with you."
+
+A few words enclosed in a lilac envelope. Words I would like to imagine you had written.
+
+You taught me that love can exist without demands, without conditions, without the need for explanations. That we can be loved even on the days when we struggle to love ourselves.
+
+Today, I did not photograph the beauty of an object. I photographed the weight of an absence.
+
+I photographed what remains when we can no longer hold someone close, yet continue to carry them within us.
+
+This is not a perfect photograph. It does not aspire to be.
+
+It is a fragment of my life. A memory. A way of preserving something that no photograph could ever fully give back to me.
+
+Farewell, little Kira.
+
+Thank you for showing me a love that asked for nothing in return.
+
+Chiara Minutillo — Unspoken Stories
+
+In loving memory of Kira.`
   }
+
 ];

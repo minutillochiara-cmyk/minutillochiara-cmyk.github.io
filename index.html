@@ -1081,57 +1081,252 @@ $("printsLink").hidden=!printsReady();
 
 }
 
+
+/* VISUAL JOURNAL — IMAGE COMPONENT */
+
+function journalFigure(data){
+
+  const figure=element(
+    "figure",null,"journal-figure"
+  );
+
+  const image=element("img");
+
+  image.src=data.src;
+  image.alt=data.title||"Unspoken Stories";
+  image.loading="lazy";
+  image.decoding="async";
+
+  if(data.href){
+
+    const link=element(
+      "a",null,"journal-photo-link"
+    );
+
+    link.href=data.href;
+    link.append(image);
+    figure.append(link);
+
+  }else{
+
+    figure.append(image);
+
+  }
+
+  const caption=element(
+    "figcaption",null,"journal-caption"
+  );
+
+  if(data.title){
+
+    caption.append(
+      element(
+        "p",
+        data.title,
+        "journal-photo-title"
+      )
+    );
+
+  }
+
+  if(data[lang]){
+
+    caption.append(
+      element(
+        "p",
+        data[lang],
+        "journal-caption-text"
+      )
+    );
+
+  }
+
+  caption.append(
+    element(
+      "p",
+      data.copyright||"© Chiara Minutillo",
+      "image-credit"
+    )
+  );
+
+  figure.append(caption);
+
+  return figure;
+
+}
+
+
+/* VISUAL JOURNAL — ARTICLE RENDERER */
+
 function renderJournal(){
 
-const container=$("journalEntries");
+  const container=$("journalEntries");
 
-container.replaceChildren();
+  container.replaceChildren();
 
-const entries=window.journal||[];
+  const entries=window.journal||[];
 
-if(!entries.length){
+  if(!entries.length){
 
-container.append(element("p",
-lang==="it"
-?"Nuove storie in arrivo."
-:"New stories coming soon."));
+    container.append(
+      element(
+        "p",
+        lang==="it"
+        ?"Nuove storie in arrivo."
+        :"New stories coming soon."
+      )
+    );
 
-return;
+    return;
+
+  }
+
+  entries.forEach(p=>{
+
+    const article=element(
+      "article",null,"journal-article"
+    );
+
+    article.append(
+      element(
+        "h3",
+        p.title,
+        "journal-title"
+      )
+    );
+
+    const meta=[
+      p.date,
+      p.category
+    ].filter(Boolean).join(" · ");
+
+    if(meta){
+
+      article.append(
+        element(
+          "p",meta,"journal-meta"
+        )
+      );
+
+    }
+
+    /* COVER IMAGE */
+
+    if(p.src){
+
+      article.append(
+        journalFigure({
+          src:p.src,
+          title:p.coverTitle||"",
+          copyright:p.coverCopyright||
+            "© Chiara Minutillo",
+          href:p.coverLink||""
+        })
+      );
+
+    }
+
+    /* NEW EDITORIAL ARTICLES */
+
+    if(
+      Array.isArray(p.sections) &&
+      p.sections.length
+    ){
+
+      p.sections.forEach(s=>{
+
+        switch(s.type){
+
+          case "heading":
+
+            article.append(
+              element(
+                "h4",
+                s[lang],
+                "journal-heading"
+              )
+            );
+
+            break;
+
+          case "text":
+
+            article.append(
+              element(
+                "p",
+                s[lang],
+                "journal-text"
+              )
+            );
+
+            break;
+
+          case "image":
+
+            if(s.src){
+
+              article.append(
+                journalFigure(s)
+              );
+
+            }
+
+            break;
+
+          case "signature":
+
+            article.append(
+              element(
+                "p",
+                s[lang],
+                "journal-signature"
+              )
+            );
+
+            break;
+
+        }
+
+      });
+
+    }else{
+
+      /* PREVIOUS ARTICLES */
+
+      article.append(
+        element(
+          "p",
+          p[lang]||"",
+          "journal-text"
+        )
+      );
+
+    }
+
+    /* INDIVIDUAL ARTICLE LINK */
+
+    if(p.slug){
+
+      const permalink=element(
+        "a",
+        lang==="it"
+        ?"Apri la pagina dell'articolo"
+        :"Open article page",
+        "journal-permalink"
+      );
+
+      permalink.href=
+        "/journal/"+p.slug+"/";
+
+      article.append(permalink);
+
+    }
+
+    container.append(article);
+
+  });
+
 }
-
-entries.forEach(p=>{
-
-const article=element("article",null,"collection");
-
-article.append(element("h3",p.title));
-
-if(p.date){
-article.append(element("p",p.date,"eyebrow"));
-}
-
-if(p.src){
-
-const im=element("img");
-
-im.src=p.src;
-im.alt=p.title;
-im.loading="lazy";
-im.style.width="100%";
-
-article.append(
-im,
-element("p","© Chiara Minutillo","image-credit")
-);
-
-}
-
-article.append(element("p",p[lang],"prose"));
-
-container.append(article);
-
-});
-}
-
 function renderPrints(){
 
 const c=window.siteConfig||{};

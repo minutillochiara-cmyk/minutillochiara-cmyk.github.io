@@ -696,7 +696,7 @@ window.journal.push({
   date: "24.12.2026",
   category: "History & Memory",
   collection: "echoes-of-time",
-  src: "the-steps-that-never-returned.jpeg",
+  src: "the-steps-that-never-returned.jpg",
   coverTitle: "The Steps That Never Returned",
   coverCopyright: "© Chiara Minutillo",
   coverLink: "/photo/the-steps-that-never-returned/",
@@ -725,7 +725,7 @@ Auschwitz is one of those places.`
 
     {
       type: "image",
-      src: "the-geometry-of-silence.jpeg",
+      src: "the-geometry-of-silence.jpg",
       title: "The Geometry of Silence",
       href: "/photo/the-geometry-of-silence/",
       copyright: "© Chiara Minutillo",

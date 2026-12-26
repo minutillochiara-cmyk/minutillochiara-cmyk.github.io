@@ -912,5 +912,207 @@ And, above all, they must never be forgotten.`
     .filter(s => s.type !== "image")
     .map(s => s.en || "")
     .join("\n\n");
+},
+
+
+window.journal.push({
+  title: "When the World Falls Silent",
+  subtitle: {
+    it: "Quando il mondo tace",
+    en: "When the World Falls Silent"
+  },
+  slug: "when-the-world-falls-silent",
+  date: "26.12.2026",
+  category: "Landscapes & Emotions",
+  collection: "silent-landscapes",
+  src: "the-road-into-silence.jpg",
+  coverTitle: "The Road into Silence",
+  coverCopyright: "© Chiara Minutillo",
+  coverLink: "/photo/the-road-into-silence/",
+
+  sections: [
+    {
+      type: "text",
+      it: `Ci sono mattine in cui il mondo sembra dimenticarsi di fare rumore.
+
+La nebbia avvolge gli alberi, attenua i colori, confonde i contorni delle cose. Le distanze perdono la loro misura e persino una strada familiare diventa un luogo da esplorare.
+
+Non serve raggiungere luoghi straordinari per incontrare la bellezza. A volte basta percorrere una strada qualunque, fermarsi e concedersi il tempo di osservare.
+
+È da questo incontro con il silenzio che nasce Silent Landscapes.`,
+
+      en: `There are mornings when the world seems to forget to make a sound.
+
+Mist embraces the trees, softens colours and blurs the outlines of things. Distances lose their meaning, and even a familiar road becomes a place waiting to be explored.
+
+We do not need to reach extraordinary places to encounter beauty. Sometimes, all it takes is an ordinary road, a moment of stillness and the willingness to truly look.
+
+It is from this encounter with silence that Silent Landscapes was born.`
+    },
+    {
+      type: "heading",
+      it: "The Road into Silence — La strada verso il silenzio",
+      en: "The Road into Silence"
+    },
+    {
+      type: "image",
+      src: "the-road-into-silence.jpg",
+      title: "The Road into Silence",
+      href: "/photo/the-road-into-silence/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Una strada vuota. Alberi spogli che intrecciano i loro rami sopra l'asfalto. Una destinazione che la nebbia custodisce gelosamente.
+
+Siamo abituati a voler sapere dove ci porteranno i nostri passi. Cerchiamo certezze, risposte, punti di riferimento. Vorremmo conoscere in anticipo ogni curva del nostro cammino.
+
+Eppure, questa strada sembra suggerire qualcosa di diverso.
+
+Non sempre abbiamo bisogno di vedere la fine del percorso per trovare il coraggio di percorrerlo. A volte è sufficiente distinguere il prossimo passo.
+
+Il resto si rivelerà lentamente.`,
+
+      en: `An empty road. Bare trees intertwining their branches above the asphalt. A destination carefully concealed by the mist.
+
+We are accustomed to wanting to know where our steps will lead us. We seek certainty, answers and familiar landmarks. We wish we could anticipate every turn along the way.
+
+And yet, this road seems to suggest something different.
+
+We do not always need to see the end of the journey to find the courage to begin. Sometimes, it is enough to see the next step.
+
+The rest will slowly reveal itself.`
+    },
+    {
+      type: "heading",
+      it: "Where the World Slows Down — Dove il mondo rallenta",
+      en: "Where the World Slows Down"
+    },
+    {
+      type: "image",
+      src: "where-the-world-slows-down.jpg",
+      title: "Where the World Slows Down",
+      href: "/photo/where-the-world-slows-down/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Viviamo in un mondo che ci chiede continuamente di accelerare. Di arrivare prima, fare di più, essere di più.
+
+Ma la natura non conosce questa fretta.
+
+Gli alberi attendono la primavera senza impazienza. La nebbia si dissolve quando arriva il suo momento. Ogni cosa segue un ritmo che non ha bisogno di essere giustificato.
+
+Fotografare questo paesaggio significa, per me, concedermi il diritto di rallentare. Di non inseguire qualcosa. Di non dover necessariamente raggiungere una meta.
+
+Semplicemente, essere presente.
+
+Forse abbiamo bisogno di ricordare che anche fermarsi è un modo di vivere.`,
+
+      en: `We live in a world that constantly asks us to move faster. To arrive sooner, do more and be more.
+
+But nature knows no such hurry.
+
+Trees wait for spring without impatience. Mist dissolves when its time comes. Everything follows a rhythm that needs no justification.
+
+For me, photographing this landscape means giving myself permission to slow down. To stop chasing something. To let go of the need to reach a destination.
+
+Simply to be present.
+
+Perhaps we need to remember that standing still is also a way of living.`
+    },
+    {
+      type: "heading",
+      it: "Beyond the Visible — Oltre il visibile",
+      en: "Beyond the Visible"
+    },
+    {
+      type: "image",
+      src: "beyond-the-visible.jpg",
+      title: "Beyond the Visible",
+      href: "/photo/beyond-the-visible/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Nell'ultima fotografia la nebbia diventa più fitta. La strada sembra dissolversi e il paesaggio perde progressivamente la propria definizione.
+
+Ciò che non vediamo, però, non smette di esistere.
+
+Gli alberi continuano oltre quella cortina bianca. La strada prosegue. Il mondo è ancora lì, anche quando i nostri occhi non riescono a raggiungerlo.
+
+Mi piace pensare che la vita, talvolta, assomigli a questo paesaggio.
+
+Ci sono momenti in cui il futuro appare indistinto, in cui le risposte sembrano lontane e ciò che conoscevamo perde improvvisamente i suoi contorni.
+
+Ma l'incertezza non è necessariamente assenza di possibilità.
+
+Forse non tutto deve essere visibile per poter essere reale. Non tutto deve essere compreso per poter essere attraversato.`,
+
+      en: `In the final photograph, the mist grows thicker. The road seems to dissolve, and the landscape gradually loses its definition.
+
+Yet what we cannot see does not cease to exist.
+
+The trees continue beyond that white veil. The road goes on. The world is still there, even when our eyes cannot reach it.
+
+I like to think that life sometimes resembles this landscape.
+
+There are moments when the future appears indistinct, when answers seem distant and everything we once knew suddenly loses its familiar outlines.
+
+But uncertainty does not necessarily mean an absence of possibilities.
+
+Perhaps not everything needs to be visible to be real. Not everything needs to be understood before we can find our way through it.`
+    },
+    {
+      type: "heading",
+      it: "La poesia del silenzio",
+      en: "The Poetry of Silence"
+    },
+    {
+      type: "text",
+      it: `In queste tre fotografie non ci sono volti, gesti o incontri. Non ci sono protagonisti nel senso più tradizionale del termine.
+
+Eppure, raccontano qualcosa di profondamente umano.
+
+Il bisogno di quiete. La fatica di convivere con l'incertezza. Il desiderio di trovare un po' di pace in un mondo che raramente smette di correre.
+
+Con Silent Landscapes vorrei raccontare anche questo: la capacità di un paesaggio di diventare lo specchio di ciò che portiamo dentro.
+
+Perché il silenzio non è sempre un vuoto da riempire.
+
+A volte è lo spazio di cui abbiamo bisogno per riuscire finalmente ad ascoltarci.`,
+
+      en: `There are no faces, gestures or encounters in these three photographs. No protagonists in the traditional sense.
+
+And yet, they tell a deeply human story.
+
+The need for stillness. The difficulty of living with uncertainty. The desire to find a little peace in a world that rarely stops rushing.
+
+Through Silent Landscapes, I also want to explore the ability of a landscape to become a reflection of what we carry within ourselves.
+
+Because silence is not always an emptiness waiting to be filled.
+
+Sometimes, it is the space we need to finally listen to ourselves.`
+    },
+    {
+      type: "signature",
+      it: "Chiara Minutillo — Unspoken Stories\n© Chiara Minutillo",
+      en: "Chiara Minutillo — Unspoken Stories\n© Chiara Minutillo"
+    }
+  ]
+});
+
+{
+  const article = window.journal[window.journal.length - 1];
+
+  article.it = article.sections
+    .filter(section => section.type !== "image")
+    .map(section => section.it || "")
+    .join("\n\n");
+
+  article.en = article.sections
+    .filter(section => section.type !== "image")
+    .map(section => section.en || "")
+    .join("\n\n");
 }
 

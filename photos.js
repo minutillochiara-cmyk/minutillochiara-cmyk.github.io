@@ -262,5 +262,26 @@ const photos = [
   en: "A chain, a padlock, iron marked by time. At Auschwitz, even the simplest objects invite us to reflect on the meaning of freedom and the importance of remembrance.",
   src: "the-weight-of-silence.jpg",
   collection: "echoes-of-time"
- }
+ },
+  {
+  title: "The Road into Silence",
+  it: "Una strada solitaria si perde nella nebbia, accompagnando lo sguardo verso un silenzio senza confini.",
+  en: "A lonely road disappears into the mist, leading the gaze towards a silence without boundaries.",
+  src: "the-road-into-silence.jpg",
+  collection: "silent-landscapes"
+},
+{
+  title: "Where the World Slows Down",
+  it: "Tra alberi spogli e nebbia, il mondo sembra rallentare, lasciando spazio alla quiete.",
+  en: "Among bare trees and mist, the world seems to slow down, making room for stillness.",
+  src: "where-the-world-slows-down.jpg",
+  collection: "silent-landscapes"
+},
+{
+  title: "Beyond the Visible",
+  it: "Non tutto ciò che ci attende è visibile. A volte la bellezza risiede proprio nel mistero di ciò che non possiamo vedere.",
+  en: "Not everything that lies ahead is visible. Sometimes beauty resides in the mystery of what we cannot see.",
+  src: "beyond-the-visible.jpg",
+  collection: "silent-landscapes"
+}
 ];

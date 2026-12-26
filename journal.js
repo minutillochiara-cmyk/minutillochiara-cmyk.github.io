@@ -912,8 +912,7 @@ And, above all, they must never be forgotten.`
     .filter(s => s.type !== "image")
     .map(s => s.en || "")
     .join("\n\n");
-},
-
+}
 
 window.journal.push({
   title: "When the World Falls Silent",

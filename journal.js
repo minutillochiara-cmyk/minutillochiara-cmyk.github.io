@@ -1114,4 +1114,117 @@ Sometimes, it is the space we need to finally listen to ourselves.`
     .map(section => section.en || "")
     .join("\n\n");
 }
+window.journal.push({
+  title: "The Unreachable Fog",
+  subtitle: {
+    it: "La nebbia irraggiungibile",
+    en: "The Unreachable Fog"
+  },
+  slug: "the-unreachable-fog",
+  date: "27.12.2026",
+  category: "Landscapes & Emotions",
+  collection: "silent-landscapes",
+  src: "the-unreachable-fog.jpg",
+  coverTitle: "The Unreachable Fog",
+  coverCopyright: "© Chiara Minutillo",
+  coverLink: "/photo/the-unreachable-fog/",
+
+  sections: [
+    {
+      type: "text",
+      it: `Non ho mai avuto paura della nebbia.
+
+Mentre guido, la osservo davanti a me. Inghiotte gli alberi, le strade, i contorni delle cose. Cancella progressivamente ogni dettaglio, fino a rendere indistinguibile ciò che prima era perfettamente visibile.
+
+A volte vorrei che facesse lo stesso con me.
+
+Eppure, per quanto io proceda, sembra sempre essere un passo più avanti. Non raggiungo mai quel muro indistinto che vedo in lontananza. Ci sono già dentro, probabilmente, ma non riesco a percepirlo.
+
+Forse è proprio questo che mi affascina. O forse è ciò che mi tormenta.`,
+
+      en: `I have never been afraid of fog.
+
+As I drive, I watch it ahead of me. It swallows trees, roads, the outlines of things. It gradually erases every detail until what was once perfectly visible becomes indistinguishable.
+
+Sometimes I wish it would do the same to me.
+
+And yet, no matter how far I travel, it always seems to remain one step ahead. I never reach that indistinct wall I see in the distance. I am probably already surrounded by it, but I cannot perceive it.
+
+Perhaps that is precisely what fascinates me. Or perhaps it is what torments me.`
+    },
+    {
+      type: "text",
+      it: `Ci sono giorni in cui vorrei semplicemente sottrarmi al rumore del mondo. Alle aspettative, alle responsabilità, alla sensazione persistente di non essere abbastanza. Vorrei non dover spiegare come sto, non dover rassicurare nessuno, non dover dimostrare continuamente qualcosa.
+
+E poi ci sono giorni in cui quel desiderio assume un significato più difficile da ammettere.
+
+Giorni in cui non vorrei soltanto essere invisibile. Vorrei non esistere.
+
+È una verità scomoda. Una di quelle che si preferisce lasciare fuori dall'inquadratura, come un elemento di disturbo che compromette la composizione di una fotografia.
+
+Ma questa volta non voglio farlo.`,
+
+      en: `There are days when I simply wish to withdraw from the noise of the world. From expectations, responsibilities, and the persistent feeling of not being enough. I wish I did not have to explain how I feel, reassure anyone, or constantly prove something.
+
+And then there are days when that desire takes on a meaning that is harder to admit.
+
+Days when I do not merely wish to be invisible. I wish I did not exist.
+
+It is an uncomfortable truth. The kind we prefer to leave outside the frame, like a distracting element that disrupts the composition of a photograph.
+
+But this time, I do not want to do that.`
+    },
+    {
+      type: "text",
+      it: `Non voglio rendere presentabile la mia fragilità. Non voglio trovare a tutti i costi una morale, una lezione o un lieto fine. Non voglio nemmeno confondere il bisogno di smettere di soffrire con una soluzione alla sofferenza.
+
+Voglio semplicemente raccontare ciò che provo.
+
+Questa fotografia non è soltanto una strada deserta avvolta dalla nebbia. È anche il ritratto di una parte di me che difficilmente lascio vedere. Una parte stanca, vulnerabile, contraddittoria. Che ama osservare il mondo, fotografarlo, raccontarlo, e che contemporaneamente fatica a trovare il proprio posto al suo interno.`,
+
+      en: `I do not want to make my vulnerability presentable. I do not want to force a moral, a lesson, or a happy ending onto it. Nor do I want to mistake the need for the pain to stop for a solution to that pain.
+
+I simply want to express what I feel.
+
+This photograph is not merely an empty road enveloped in fog. It is also a portrait of a part of myself that I rarely allow others to see. A tired, vulnerable, contradictory part. One that loves observing the world, photographing it, and telling its stories, yet struggles to find its own place within it.`
+    },
+    {
+      type: "text",
+      it: `Non ho ancora imparato a convivere con tutte queste contraddizioni.
+
+Oggi, però, ho scelto di fotografarle. E di dare loro delle parole, anziché continuare a custodirle nel silenzio.
+
+Non perché il dolore sia bello.
+
+Ma perché anche ciò che fa male merita di essere ascoltato.`,
+
+      en: `I have not yet learned to live with all these contradictions.
+
+Today, however, I chose to photograph them. And to give them words, rather than continue to hold them in silence.
+
+Not because pain is beautiful.
+
+But because even what hurts deserves to be heard.`
+    },
+    {
+      type: "signature",
+      it: "Unspoken Stories — Sometimes, the hardest stories to tell are our own.",
+      en: "Unspoken Stories — Sometimes, the hardest stories to tell are our own."
+    }
+  ]
+});
+
+{
+  const entry = window.journal[window.journal.length - 1];
+
+  entry.it = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.it || "")
+    .join("\n\n");
+
+  entry.en = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.en || "")
+    .join("\n\n");
+}
 

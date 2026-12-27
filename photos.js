@@ -283,5 +283,12 @@ const photos = [
   en: "Not everything that lies ahead is visible. Sometimes beauty resides in the mystery of what we cannot see.",
   src: "beyond-the-visible.jpg",
   collection: "silent-landscapes"
+},
+{
+  title: "The Unreachable Fog",
+  it: "Una strada che scompare nella nebbia, un orizzonte che sembra allontanarsi a ogni passo. Una riflessione sulla fragilità, sul silenzio e sulla distanza tra ciò che vediamo e ciò che sentiamo.",
+  en: "A road disappearing into the fog, a horizon that seems to retreat with every step. A reflection on vulnerability, silence and the distance between what we see and what we feel.",
+  src: "the-unreachable-fog.jpg",
+  collection: "silent-landscapes"
 }
 ];

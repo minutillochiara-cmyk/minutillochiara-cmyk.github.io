@@ -1228,3 +1228,236 @@ But because even what hurts deserves to be heard.`
     .join("\n\n");
 }
 
+window.journal.push({
+  title: "Lives in Transit",
+  subtitle: {
+    it: "Vite di passaggio",
+    en: "Lives in Transit"
+  },
+  slug: "lives-in-transit",
+  date: "28.12.2026",
+  category: "Urban Life & Human Connections",
+  collection: "in-transit",
+  src: "the-space-between.jpg",
+  coverTitle: "The Space Between",
+  coverCopyright: "© Chiara Minutillo",
+  coverLink: "/photo/the-space-between/",
+
+  sections: [
+    {
+      type: "text",
+      it: `Ci sono luoghi in cui nessuno sembra appartenere davvero, eppure tutti, per qualche istante, ne fanno parte.
+
+La metropolitana è uno di questi.`,
+      en: `There are places where no one seems to truly belong, yet everyone, for a brief moment, becomes part of them.
+
+The underground is one of those places.`
+    },
+    {
+      type: "image",
+      src: "the-beginning.jpg",
+      title: "The Beginning",
+      href: "/photo/the-beginning/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Salgo le scale mobili insieme a persone di cui non conosco il nome. Non so da dove vengano, dove stiano andando, chi le aspetti o se ci sia qualcuno ad aspettarle.
+
+Per qualche minuto, però, condividiamo lo stesso viaggio.`,
+      en: `I take the escalator alongside people whose names I do not know. I do not know where they come from, where they are going, who is waiting for them, or whether anyone is waiting at all.
+
+For a few minutes, however, we share the same journey.`
+    },
+    {
+      type: "image",
+      src: "a-place-in-transit.jpg",
+      title: "A Place in Transit",
+      href: "/photo/a-place-in-transit/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Mi piace osservare.
+
+Un uomo con un cappuccio grigio e una giacca verde, illuminato dalla luce che attraversa il finestrino.`,
+      en: `I like to observe.
+
+A man wearing a grey hood and a green jacket, illuminated by the light streaming through the window.`
+    },
+    {
+      type: "image",
+      src: "the-unknown-passenger.jpg",
+      title: "The Unknown Passenger",
+      href: "/photo/the-unknown-passenger/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Un paio di scarpe che raccontano una presenza senza mostrarne il volto.`,
+      en: `A pair of shoes that tells the story of someone's presence without revealing their face.`
+    },
+    {
+      type: "image",
+      src: "small-human-traces.jpg",
+      title: "Small Human Traces",
+      href: "/photo/small-human-traces/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Due persone sedute l'una accanto all'altra, con lo sguardo rivolto verso orizzonti differenti.`,
+      en: `Two people sitting side by side, their gazes turned towards different horizons.`
+    },
+    {
+      type: "image",
+      src: "different-horizons.jpg",
+      title: "Different Horizons",
+      href: "/photo/different-horizons/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Un uomo con gli occhi chiusi, come se il mondo gli avesse concesso una breve tregua.`,
+      en: `A man with his eyes closed, as though the world had granted him a brief respite.`
+    },
+    {
+      type: "image",
+      src: "a-moment-of-rest.jpg",
+      title: "A Moment of Rest",
+      href: "/photo/a-moment-of-rest/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Un ragazzo assorto nello schermo del telefono.`,
+      en: `A young man absorbed in the screen of his phone.`
+    },
+    {
+      type: "image",
+      src: "elsewhere.jpg",
+      title: "Elsewhere",
+      href: "/photo/elsewhere/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Qualcuno che indossa le cuffie, forse per ritagliarsi un piccolo spazio privato in mezzo agli altri.`,
+      en: `Someone wearing headphones, perhaps to carve out a small private space in the midst of others.`
+    },
+    {
+      type: "image",
+      src: "a-world-within.jpg",
+      title: "A World Within",
+      href: "/photo/a-world-within/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Non conosco le loro storie.
+
+Forse qualcuno sta tornando a casa dopo una giornata difficile. Qualcuno sta andando incontro a una persona amata. Qualcun altro potrebbe semplicemente desiderare che quella giornata finisca.
+
+Potrei essere una di loro.
+
+In fondo, anch'io custodisco pensieri che nessuno dei miei compagni di viaggio può vedere. Anch'io occupo un sedile, guardo fuori dal finestrino, attraverso corridoi e stazioni, portando con me qualcosa che non si vede.
+
+Mi affascina questo paradosso: essere così vicini da potersi sfiorare e, allo stesso tempo, così lontani da non sapere nulla gli uni degli altri.
+
+Poi arriva una fermata.
+
+Le porte si aprono. Qualcuno scende, qualcun altro prende il suo posto. Le geometrie rimangono identiche, i sedili conservano lo stesso colore, le scale mobili continuano a muoversi.
+
+Cambiano soltanto le storie che attraversano questi spazi.`,
+      en: `I do not know their stories.
+
+Perhaps someone is returning home after a difficult day. Someone is on their way to meet a loved one. Someone else might simply wish for the day to end.
+
+I could be one of them.
+
+After all, I too carry thoughts that none of my fellow passengers can see. I too occupy a seat, look out of the window, walk through corridors and stations, carrying something invisible with me.
+
+I am fascinated by this paradox: being close enough to brush against one another, yet so distant that we know nothing about each other.
+
+Then comes a stop.
+
+The doors open. Someone gets off, someone else takes their place. The geometry remains unchanged, the seats retain their colour, the escalators keep moving.
+
+Only the stories passing through these spaces change.`
+    },
+    {
+      type: "image",
+      src: "the-space-between.jpg",
+      title: "The Space Between",
+      href: "/photo/the-space-between/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Due scale parallele. Una sale, l'altra scende. Percorsi vicini, direzioni opposte.
+
+Un po' come noi.`,
+      en: `Two parallel escalators. One goes up, the other goes down. Paths running side by side, in opposite directions.
+
+A little like us.`
+    },
+    {
+      type: "image",
+      src: "parallel-paths.jpg",
+      title: "Parallel Paths",
+      href: "/photo/parallel-paths/",
+      copyright: "© Chiara Minutillo"
+    },
+    {
+      type: "text",
+      it: `Forse non incontrerò mai più nessuna delle persone che ho fotografato oggi. Probabilmente loro non conserveranno alcun ricordo di me.
+
+Eppure, per un breve frammento di tempo, le nostre vite hanno condiviso le stesse coordinate.
+
+Ho voluto conservare quel frammento.
+
+Non per raccontare chi fossero, ma per ricordare che esistevano. Che dietro ogni presenza apparentemente anonima c'è un universo che non conosciamo.
+
+La città è piena di storie che nessuno racconta.
+
+Alcune viaggiano semplicemente accanto a noi.`,
+      en: `Perhaps I will never meet any of the people I photographed today again. They will probably have no memory of me.
+
+And yet, for a brief fragment of time, our lives shared the same coordinates.
+
+I wanted to preserve that fragment.
+
+Not to tell the story of who they were, but to remember that they existed. That behind every seemingly anonymous presence lies a universe we know nothing about.
+
+The city is full of stories that no one tells.
+
+Some simply travel alongside us.`
+    },
+    {
+      type: "signature",
+      it: `Brescia, dicembre 2026.
+
+Chiara Minutillo — Unspoken Stories`,
+      en: `Brescia, December 2026.
+
+Chiara Minutillo — Unspoken Stories`
+    }
+  ]
+});
+
+{
+  const entry = window.journal[
+    window.journal.length - 1
+  ];
+
+  entry.it = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.it || "")
+    .join("\n\n");
+
+  entry.en = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.en || "")
+    .join("\n\n");
+}
+

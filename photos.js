@@ -291,7 +291,7 @@ const photos = [
   src: "the-unreachable-fog.jpg",
   collection: "silent-landscapes"
 }
-];,
+];
 photos.push(
   {
     title: "The Beginning",

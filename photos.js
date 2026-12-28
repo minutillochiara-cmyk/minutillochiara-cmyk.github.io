@@ -291,4 +291,76 @@ const photos = [
   src: "the-unreachable-fog.jpg",
   collection: "silent-landscapes"
 }
-];
+];,
+photos.push(
+  {
+    title: "The Beginning",
+    it: "Ogni viaggio comincia con un movimento, una direzione e una storia ancora da raccontare.",
+    en: "Every journey begins with movement, a direction and a story yet to be told.",
+    src: "the-beginning.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "A Place in Transit",
+    it: "Un luogo che appartiene per qualche istante a tutti, senza appartenere davvero a nessuno.",
+    en: "A place that belongs to everyone for a moment, yet truly belongs to no one.",
+    src: "a-place-in-transit.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "The Space Between",
+    it: "Tra sedili vuoti e geometrie ricorrenti, uno spazio attraversato ogni giorno da storie diverse.",
+    en: "Among empty seats and recurring geometries, a space crossed by different stories every day.",
+    src: "the-space-between.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "The Unknown Passenger",
+    it: "Una presenza sconosciuta, illuminata dalla luce di un viaggio condiviso.",
+    en: "An unknown presence, illuminated by the light of a shared journey.",
+    src: "the-unknown-passenger.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "Small Human Traces",
+    it: "Non sempre serve un volto per raccontare una presenza umana.",
+    en: "A face is not always needed to tell the story of a human presence.",
+    src: "small-human-traces.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "Different Horizons",
+    it: "Seduti l'uno accanto all'altro, attraversiamo lo stesso spazio osservando mondi differenti.",
+    en: "Sitting side by side, we travel through the same space while looking at different worlds.",
+    src: "different-horizons.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "A Moment of Rest",
+    it: "Una breve tregua, un istante di quiete nel movimento incessante della città.",
+    en: "A brief respite, a moment of stillness within the city's constant movement.",
+    src: "a-moment-of-rest.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "Elsewhere",
+    it: "Fisicamente presenti, eppure altrove. Piccoli universi personali attraversano la città.",
+    en: "Physically present, yet elsewhere. Small personal universes travel through the city.",
+    src: "elsewhere.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "A World Within",
+    it: "Un piccolo spazio privato custodito nel cuore di un viaggio collettivo.",
+    en: "A small private space held within the heart of a shared journey.",
+    src: "a-world-within.jpg",
+    collection: "in-transit"
+  },
+  {
+    title: "Parallel Paths",
+    it: "Percorsi vicini, direzioni opposte. Come tante vite che si sfiorano senza incontrarsi davvero.",
+    en: "Parallel paths, opposite directions. Like countless lives that brush past one another without truly meeting.",
+    src: "parallel-paths.jpg",
+    collection: "in-transit"
+  }
+);

@@ -1436,9 +1436,15 @@ Some simply travel alongside us.`
     {
       type: "signature",
       it: `Brescia, dicembre 2026.
+      Nota sulla privacy
+
+Alcuni tratti somatici delle persone ritratte sono stati modificati digitalmente per tutelarne la riservatezza.
 
 Chiara Minutillo — Unspoken Stories`,
       en: `Brescia, December 2026.
+      Privacy Note
+
+Some facial features of the individuals depicted have been digitally altered to protect their privacy.
 
 Chiara Minutillo — Unspoken Stories`
     }

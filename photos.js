@@ -364,3 +364,84 @@ photos.push(
     collection: "in-transit"
   }
 );
+
+photos.push(
+  {
+    title: "The Shadow",
+    it: "Talvolta ciò che proiettiamo nel mondo è più grande di ciò che riusciamo a vedere in noi stessi.",
+    en: "Sometimes what we project into the world is greater than what we are able to see in ourselves.",
+    src: "the-shadow.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Traces of Time",
+    it: "Graffi, metallo consumato e piccole imperfezioni custodiscono la memoria di una passione vissuta, nota dopo nota.",
+    en: "Scratches, worn metal and small imperfections preserve the memory of a passion lived, note by note.",
+    src: "traces-of-time-music.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Silent Strings",
+    it: "Anche nel silenzio, uno strumento custodisce le melodie del passato e quelle che ancora aspettano di nascere.",
+    en: "Even in silence, an instrument holds the melodies of the past and those still waiting to be born.",
+    src: "silent-strings.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Before the Sound",
+    it: "Prima che nasca la musica, esiste un dialogo intimo tra il musicista e il suo strumento.",
+    en: "Before music is born, there is an intimate dialogue between the musician and his instrument.",
+    src: "before-the-sound.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "The Language of Hands",
+    it: "Ci sono mani che hanno imparato a parlare una lingua che non ha bisogno di parole.",
+    en: "Some hands have learned to speak a language that needs no words.",
+    src: "the-language-of-hands.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Six Strings, One Voice",
+    it: "Sei corde, infinite possibilità. Una voce che non ha bisogno di parole per raccontare chi siamo.",
+    en: "Six strings, endless possibilities. A voice that needs no words to tell the story of who we are.",
+    src: "six-strings-one-voice.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "An Intimate Voice",
+    it: "Ci sono emozioni che soltanto attraverso la musica riescono finalmente a trovare una voce.",
+    en: "Some emotions can only find their voice through music.",
+    src: "an-intimate-voice.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Beyond Words",
+    it: "Il mondo sembra scomparire. Rimangono soltanto sei corde e tutto ciò che le parole non riescono a raccontare.",
+    en: "The world seems to disappear. Only six strings remain, and everything that words cannot express.",
+    src: "beyond-words.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Alone with Music",
+    it: "Anche davanti a un pubblico, si può rimanere meravigliosamente soli con la propria passione.",
+    en: "Even in front of an audience, one can remain wonderfully alone with one's passion.",
+    src: "alone-with-music.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Pure Joy",
+    it: "Quando la gioia di fare ciò che si ama diventa più importante della paura di non essere abbastanza.",
+    en: "When the joy of doing what you love becomes greater than the fear of not being enough.",
+    src: "pure-joy.jpg",
+    collection: "human-fragments"
+  },
+  {
+    title: "Louder Than Doubt",
+    it: "Non occorre essere privi di dubbi per creare bellezza. A volte basta lasciare che la propria passione abbia una voce più forte.",
+    en: "You do not need to be free from doubt to create beauty. Sometimes you simply need to let your passion have a louder voice.",
+    src: "louder-than-doubt.jpg",
+    collection: "human-fragments"
+  }
+);
+

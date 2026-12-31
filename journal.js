@@ -1467,3 +1467,473 @@ Chiara Minutillo — Unspoken Stories`
     .join("\n\n");
 }
 
+window.journal.push({
+  title: "Louder Than Doubt",
+  subtitle: {
+    it: "Più forte del dubbio",
+    en: "Louder Than Doubt"
+  },
+  slug: "louder-than-doubt",
+  date: "01.01.2027",
+  category: "Music & Human Expression",
+  collection: "human-fragments",
+  src: "louder-than-doubt.jpg",
+  coverTitle: "Louder Than Doubt",
+  coverCopyright: "© Chiara Minutillo",
+  coverLink: "/photo/louder-than-doubt/",
+
+  sections: [
+    {
+      type: "text",
+      it: `Come si fotografa qualcosa che non si può vedere?
+
+La musica non ha una forma, non ha un colore, non occupa uno spazio che l'obiettivo possa delimitare. Esiste nel tempo, attraversa l'aria e raggiunge qualcosa dentro di noi.
+
+Quando fotografiamo un musicista, non possiamo trattenere il suono. Possiamo però cercarne le tracce.
+
+Nelle mani. Nelle espressioni del volto. Nelle ombre. In un sorriso che nasce senza essere cercato.
+
+Queste fotografie, scattate in momenti diversi, diventano oggi un unico racconto. Non il racconto di un concerto, ma quello di una passione.
+
+Una composizione fotografica in quattro movimenti.`,
+
+      en: `How do you photograph something you cannot see?
+
+Music has no shape, no colour, no space that a camera lens can define. It exists in time, travels through the air and reaches something within us.
+
+When we photograph a musician, we cannot capture the sound itself. But we can search for its traces.
+
+In the hands. In facial expressions. In shadows. In a smile that emerges spontaneously.
+
+These photographs, taken at different moments, now become a single narrative. Not the story of a concert, but the story of a passion.
+
+A photographic composition in four movements.`
+    },
+
+    {
+      type: "heading",
+      it: "I. Silence — Il silenzio",
+      en: "I. Silence"
+    },
+
+    {
+      type: "image",
+      src: "the-shadow.jpg",
+      title: "The Shadow",
+      href: "/photo/the-shadow/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Prima della musica c'è il silenzio.
+
+Uno spazio apparentemente vuoto, eppure ricco di possibilità. Un istante in cui tutto deve ancora accadere.
+
+In The Shadow, la presenza umana si racconta attraverso ciò che la luce lascia emergere. Non tutto deve essere visibile per avere un significato.
+
+Anche la musica, in fondo, nasce da ciò che ancora non possiamo ascoltare.`,
+
+      en: `Before music, there is silence.
+
+An apparently empty space, yet filled with possibilities. A moment in which everything is still waiting to happen.
+
+In The Shadow, human presence reveals itself through what the light allows us to see. Not everything needs to be visible to hold meaning.
+
+Music, after all, also begins with what we cannot yet hear.`
+    },
+
+    {
+      type: "image",
+      src: "traces-of-time-music.jpg",
+      title: "Traces of Time",
+      href: "/photo/traces-of-time-music/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Uno strumento musicale non è soltanto un oggetto.
+
+Le superfici consumate, i piccoli graffi, le imperfezioni raccontano il tempo trascorso insieme. Sono tracce di gesti ripetuti, di tentativi, di errori e di melodie.
+
+La bellezza non risiede necessariamente nell'assenza di imperfezioni.
+
+A volte è proprio il tempo a rendere qualcosa insostituibile.`,
+
+      en: `A musical instrument is more than an object.
+
+Worn surfaces, small scratches and imperfections tell the story of time spent together. They are traces of repeated gestures, attempts, mistakes and melodies.
+
+Beauty does not necessarily lie in the absence of imperfections.
+
+Sometimes it is time itself that makes something irreplaceable.`
+    },
+
+    {
+      type: "image",
+      src: "silent-strings.jpg",
+      title: "Silent Strings",
+      href: "/photo/silent-strings/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Anche quando nessuno le sfiora, le corde sembrano custodire una promessa.
+
+La musica non è ancora iniziata, oppure è già terminata.
+
+La fotografia non ce lo dice.
+
+Ci lascia semplicemente abitare quello spazio sospeso tra il ricordo di un suono e l'attesa del successivo.`,
+
+      en: `Even when no one touches them, the strings seem to hold a promise.
+
+The music has not yet begun, or perhaps it has already ended.
+
+The photograph does not tell us.
+
+It simply allows us to inhabit that suspended space between the memory of a sound and the anticipation of the next.`
+    },
+
+    {
+      type: "heading",
+      it: "II. Touch — Il tocco",
+      en: "II. Touch"
+    },
+
+    {
+      type: "image",
+      src: "before-the-sound.jpg",
+      title: "Before the Sound",
+      href: "/photo/before-the-sound/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Poi arriva il gesto.
+
+Una mano raggiunge lo strumento. Le dita cercano la propria posizione. La distanza tra il silenzio e il suono si riduce a pochi millimetri.
+
+Mi affascinano questi piccoli movimenti, quelli che spesso sfuggono a chi ascolta, ma senza i quali nessuna musica potrebbe esistere.
+
+Prima di essere espressione, la musica è anche contatto.`,
+
+      en: `Then comes the gesture.
+
+A hand reaches for the instrument. Fingers find their position. The distance between silence and sound narrows to a few millimetres.
+
+I am fascinated by these small movements, the ones that often escape the listener's attention, yet without which no music could exist.
+
+Before becoming expression, music is also touch.`
+    },
+
+    {
+      type: "image",
+      src: "the-language-of-hands.jpg",
+      title: "The Language of Hands",
+      href: "/photo/the-language-of-hands/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Le mani possiedono una memoria particolare.
+
+Imparano attraverso la ripetizione, conservano movimenti, trasformano ciò che inizialmente richiedeva uno sforzo consapevole in qualcosa di sempre più naturale.
+
+Dietro un gesto apparentemente semplice possono nascondersi anni di dedizione.
+
+Fotografare quelle mani significa anche riconoscere il valore di tutto ciò che precede un'esibizione e che il pubblico raramente ha occasione di vedere.`,
+
+      en: `Hands possess a particular kind of memory.
+
+They learn through repetition, retain movements and transform what once required conscious effort into something increasingly natural.
+
+Years of dedication can lie behind an apparently simple gesture.
+
+Photographing those hands also means recognising the value of everything that precedes a performance and that an audience rarely gets to see.`
+    },
+
+    {
+      type: "image",
+      src: "six-strings-one-voice.jpg",
+      title: "Six Strings, One Voice",
+      href: "/photo/six-strings-one-voice/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Sei corde.
+
+Un numero finito di elementi da cui possono nascere infinite possibilità espressive.
+
+Mi piace pensare che anche la creatività funzioni così. Non abbiamo necessariamente bisogno di strumenti straordinari per raccontare qualcosa di autentico.
+
+Abbiamo bisogno di trovare il nostro modo di utilizzarli.
+
+Di trasformare qualcosa che appartiene a molti in una voce che appartiene soltanto a noi.`,
+
+      en: `Six strings.
+
+A finite number of elements from which endless expressive possibilities can emerge.
+
+I like to think that creativity works in much the same way. We do not necessarily need extraordinary tools to express something authentic.
+
+We need to find our own way of using them.
+
+To transform something shared by many into a voice that belongs only to us.`
+    },
+
+    {
+      type: "heading",
+      it: "III. Expression — L'espressione",
+      en: "III. Expression"
+    },
+
+    {
+      type: "image",
+      src: "an-intimate-voice.jpg",
+      title: "An Intimate Voice",
+      href: "/photo/an-intimate-voice/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Ci sono emozioni che le parole non riescono a contenere.
+
+Forse è per questo che dipingiamo, scriviamo, fotografiamo, suoniamo.
+
+Cerchiamo linguaggi alternativi attraverso cui dare una forma a ciò che portiamo dentro.
+
+Osservando un musicista attraverso l'obiettivo, mi interessa soprattutto quel momento in cui l'esibizione sembra diventare qualcosa di più intimo.
+
+Non posso sapere quali emozioni stia vivendo.
+
+Posso però osservare il modo in cui la musica prende forma attraverso il suo corpo.`,
+
+      en: `There are emotions that words cannot contain.
+
+Perhaps that is why we paint, write, photograph and play music.
+
+We search for alternative languages through which to give shape to what we carry within us.
+
+When observing a musician through my lens, I am particularly drawn to the moment when a performance seems to become something more intimate.
+
+I cannot know what emotions he is experiencing.
+
+But I can observe the way music takes shape through his body.`
+    },
+
+    {
+      type: "image",
+      src: "beyond-words.jpg",
+      title: "Beyond Words",
+      href: "/photo/beyond-words/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `La fotografia e la musica sembrano appartenere a due mondi opposti.
+
+Una vive nell'immobilità, l'altra nel movimento. Una conserva un istante, l'altra esiste attraverso una successione di istanti.
+
+Eppure condividono qualcosa.
+
+Entrambe possono comunicare senza spiegare. Possono raggiungere qualcuno senza imporgli un significato.
+
+Lasciano spazio a ciò che ciascuno porta con sé.`,
+
+      en: `Photography and music seem to belong to two opposing worlds.
+
+One lives in stillness, the other in movement. One preserves a moment, the other exists through a succession of moments.
+
+And yet they share something.
+
+Both can communicate without explaining. Both can reach someone without imposing a meaning.
+
+They leave room for what each of us brings to them.`
+    },
+
+    {
+      type: "image",
+      src: "alone-with-music.jpg",
+      title: "Alone with Music",
+      href: "/photo/alone-with-music/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Si può essere circondati da persone e ritrovarsi, per un istante, soli con qualcosa che si ama.
+
+Non necessariamente una solitudine dolorosa.
+
+Piuttosto uno spazio personale, in cui il rumore delle aspettative sembra attenuarsi e rimane soltanto il gesto creativo.
+
+Conosco qualcosa di quella sensazione.
+
+La ritrovo quando fotografo, quando scrivo, quando mi perdo nei dettagli di qualcosa che desidero creare.
+
+Per qualche istante, ciò che sto facendo diventa più importante del modo in cui potrebbe essere giudicato.`,
+
+      en: `You can be surrounded by people and find yourself, for a moment, alone with something you love.
+
+Not necessarily a painful kind of solitude.
+
+Rather, a personal space in which the noise of expectations seems to fade, leaving only the creative act.
+
+I recognise something of that feeling.
+
+I find it when I photograph, when I write, when I lose myself in the details of something I wish to create.
+
+For a moment, what I am doing becomes more important than how it might be judged.`
+    },
+
+    {
+      type: "heading",
+      it: "IV. Freedom — La libertà",
+      en: "IV. Freedom"
+    },
+
+    {
+      type: "image",
+      src: "pure-joy.jpg",
+      title: "Pure Joy",
+      href: "/photo/pure-joy/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `E poi c'è il sorriso.
+
+Tra tutte le espressioni che ho fotografato, questa mi ricorda qualcosa che troppo spesso dimentichiamo.
+
+Non tutto ciò che facciamo deve avere uno scopo produttivo. Non ogni passione deve trasformarsi in un risultato, in una professione o in qualcosa che gli altri ritengano importante.
+
+Esistono cose che meritano un posto nella nostra vita semplicemente perché ci fanno stare bene.
+
+Perché ci appartengono.
+
+Perché ci permettono di esprimere una parte di noi che altrimenti rimarrebbe in silenzio.
+
+Forse dovremmo concederci più spesso la libertà di fare qualcosa soltanto per la gioia di farlo.`,
+
+      en: `And then there is the smile.
+
+Of all the expressions I have photographed, this one reminds me of something we too often forget.
+
+Not everything we do needs to serve a productive purpose. Not every passion needs to become an achievement, a profession or something others consider important.
+
+Some things deserve a place in our lives simply because they bring us joy.
+
+Because they belong to us.
+
+Because they allow us to express a part of ourselves that would otherwise remain silent.
+
+Perhaps we should more often grant ourselves the freedom to do something simply for the joy of doing it.`
+    },
+
+    {
+      type: "image",
+      src: "louder-than-doubt.jpg",
+      title: "Louder Than Doubt",
+      href: "/photo/louder-than-doubt/",
+      copyright: "© Chiara Minutillo"
+    },
+
+    {
+      type: "text",
+      it: `Ho scelto di intitolare questo racconto Louder Than Doubt.
+
+Più forte del dubbio.
+
+Non perché conosca i pensieri della persona che ho fotografato, né perché possa raccontare le sue battaglie interiori.
+
+Questo titolo racconta soprattutto ciò che queste immagini suscitano in me.
+
+Conosco quella voce che ci domanda se siamo abbastanza bravi. Se ciò che facciamo abbia davvero valore. Se non dovremmo dedicare il nostro tempo a qualcosa di più utile, più serio, più importante.
+
+Una voce che talvolta diventa così insistente da impedirci di apprezzare persino ciò che amiamo.
+
+Ma la creatività non dovrebbe essere un esame da superare.
+
+Non dobbiamo essere straordinari per avere il diritto di creare. Non dobbiamo essere perfetti per poter condividere qualcosa di nostro.
+
+Possiamo suonare, fotografare, dipingere, scrivere. Possiamo sbagliare, imparare, ricominciare.
+
+Possiamo semplicemente amare ciò che facciamo.
+
+Forse la libertà non consiste nel riuscire a mettere definitivamente a tacere ogni dubbio.
+
+Forse consiste nel continuare a creare anche quando quella voce è ancora presente.
+
+Lasciando che, almeno per un istante, la nostra passione abbia una voce più forte.
+
+Louder than doubt.`,
+
+      en: `I chose to call this photographic narrative Louder Than Doubt.
+
+Not because I know the thoughts of the person I photographed, nor because I can tell the story of his inner struggles.
+
+This title is primarily about what these images awaken in me.
+
+I recognise the voice that asks whether we are good enough. Whether what we do truly matters. Whether we should spend our time on something more useful, more serious, more important.
+
+A voice that sometimes becomes so persistent that it prevents us from enjoying even the things we love.
+
+But creativity should not be a test we have to pass.
+
+We do not have to be extraordinary to have the right to create. We do not have to be perfect to share something of ourselves.
+
+We can play music, photograph, paint and write. We can make mistakes, learn and begin again.
+
+We can simply love what we do.
+
+Perhaps freedom does not mean silencing every doubt once and for all.
+
+Perhaps it means continuing to create even when that voice is still present.
+
+Allowing our passion, at least for a moment, to have a louder voice.
+
+Louder than doubt.`
+    },
+
+    {
+      type: "signature",
+      it: `Chiara Minutillo — Unspoken Stories
+
+Testo e fotografie © Chiara Minutillo.
+Tutti i diritti riservati.`,
+
+      en: `Chiara Minutillo — Unspoken Stories
+
+Text and photographs © Chiara Minutillo.
+All rights reserved.`
+    }
+  ]
+});
+
+{
+  const entry = window.journal[
+    window.journal.length - 1
+  ];
+
+  entry.it = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.it || "")
+    .join("\n\n");
+
+  entry.en = entry.sections
+    .filter(s => s.type !== "image")
+    .map(s => s.en || "")
+    .join("\n\n");
+}
+
+
